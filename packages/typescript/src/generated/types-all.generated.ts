@@ -1444,6 +1444,14 @@ export type AgeVerificationWorkflowFragment = {
   __typename: "AgeVerificationWorkflow";
 };
 
+/** ℹ️ Not real Twitch type name */
+export type AgencyTalent_Agency = {
+  id: ID;
+  /** ⚠️ Low confidence about: nullable */
+  displayName: null | string;
+  __typename: string;
+};
+
 export type AggregateReactionsBreakdownByContentKeyFragment = {
   /** @example ["", "SullenColdbloodedSwanDBstyle-zRyQjXuUzTNRwK7H", "FaintProtectiveSquirrelAsianGlow-WELiiMEnBqJBfdDa"] */
   id: ID;
@@ -3052,11 +3060,11 @@ export type AnnualRecapClip = {
     __typename: "Broadcast";
   };
   assets: {
-    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
     id: ID;
     /**
-     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-     * @gqlArg `height: Int [272, 480, 147]`
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
      */
     thumbnailURL: string;
     curator: null | {
@@ -3124,11 +3132,11 @@ export type AnnualRecapClip2024 = {
     __typename: "Broadcast";
   };
   assets: {
-    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
     id: ID;
     /**
-     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-     * @gqlArg `height: Int [272, 480, 147]`
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
      */
     thumbnailURL: string;
     curator: null | {
@@ -3196,11 +3204,11 @@ export type AnnualRecapClip2025 = {
     __typename: "Broadcast";
   };
   assets: {
-    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
     id: ID;
     /**
-     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-     * @gqlArg `height: Int [272, 480, 147]`
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
      */
     thumbnailURL: string;
     curator: null | {
@@ -3609,7 +3617,7 @@ export type AnnualRecapVideo2024 = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -3654,7 +3662,7 @@ export type AnnualRecapVideo2025 = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -6058,44 +6066,6 @@ export type BroadcasterInfo = {
   __typename: "User";
 };
 
-/** ℹ️ Not real Twitch type name */
-export type BroadcasterLanguages =
-  | "AR"
-  | "ASL"
-  | "BG"
-  | "CA"
-  | "CS"
-  | "DA"
-  | "DE"
-  | "EL"
-  | "EN"
-  | "ES"
-  | "FI"
-  | "FR"
-  | "HI"
-  | "HU"
-  | "ID"
-  | "IT"
-  | "JA"
-  | "KO"
-  | "MS"
-  | "NL"
-  | "NO"
-  | "OTHER"
-  | "PL"
-  | "PT"
-  | "RO"
-  | "RU"
-  | "SK"
-  | "SV"
-  | "TH"
-  | "TL"
-  | "TR"
-  | "UK"
-  | "VI"
-  | "ZH"
-  | "ZH_HK";
-
 export type BrowsableCollectionStreamsOptions = {
   recommendationsContext?: null | RecommendationsContext;
   /** @example ["twilight-browsable-collections"] */
@@ -6234,7 +6204,7 @@ export type BrowsePagePopularStreamsWithTagsNode = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -6271,7 +6241,7 @@ export type BrowseVerticalGame = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /** @aliasFor tags */
@@ -6892,7 +6862,7 @@ export type CampaignInProgress = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -7459,7 +7429,7 @@ export type CategoryFilterDropdownSearchFragment = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -7495,7 +7465,7 @@ export type CategoryFragment = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   __typename: "Game";
@@ -7658,7 +7628,7 @@ export type CategoryWidePromotions_CategoryWidePromotionInstancesEdgesNode = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -8179,7 +8149,7 @@ export type ChannelFollowers = {
   followers: {
     /**
      * @format uint32
-     * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+     * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
      */
     totalCount: null | number;
     __typename: "FollowerConnection";
@@ -8306,7 +8276,7 @@ export type ChannelHomeClip = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -8367,10 +8337,35 @@ export type ChannelHomeClip = {
   guestStarParticipants: null | {
     host: null | GuestStarUser;
     guests: null | (null | GuestStarUser)[];
-    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
     sessionIdentifier: string;
     __typename: "GuestStarParticipants";
   };
+  previewThumbnailProperties: {
+    /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
+    blurReason: BlurReason;
+    __typename: "PreviewThumbnailProperties";
+  };
+  assets: {
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
+    id: ID;
+    /**
+     * @format float
+     * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
+     */
+    aspectRatio: number;
+    /**
+     * @format date-time
+     * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
+     */
+    createdAt: string;
+    /**
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
+     */
+    thumbnailURL: string;
+    __typename: "ClipAsset";
+  }[];
   __typename: "Clip";
 };
 
@@ -11562,7 +11557,7 @@ export type Clip = {
    * @example [957063, 957456, 899934, 944919, 773854]
    */
   viewCount: number;
-  /** @example ["EN", "ES", "RU"] */
+  /** @example ["EN", "ES", "ZH_HK", "RU"] */
   language: ClipLanguage;
   curator: null | {
     /**
@@ -11589,7 +11584,7 @@ export type Clip = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -11650,7 +11645,7 @@ export type Clip = {
   isAutoCurated: boolean;
   guestStarParticipants: null | {
     guests: null | (null | GuestStarUser)[];
-    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
     sessionIdentifier: string;
     __typename: "GuestStarParticipants";
   };
@@ -11658,19 +11653,19 @@ export type Clip = {
 };
 
 export type ClipAssetFragment = {
-  /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+  /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
   id: ID;
   /**
    * @format float
-   * @example [1.7777777777777777, 0.5625, 0.5660377358490566, 0.5627198124267292, 1.7770833333333333]
+   * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
    */
   aspectRatio: number;
   /**
    * @format date-time
-   * @example ["2026-06-07T01:55:09.68177848Z", "2026-10-11T17:11:21.793692021Z"]
+   * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
    */
   createdAt: string;
-  /** @example ["CREATED", "FAILED"] */
+  /** @example ["CREATED", "FAILED", "CREATING"] */
   creationState: CreationState;
   curator: null | {
     /**
@@ -11691,8 +11686,8 @@ export type ClipAssetFragment = {
     __typename: "User";
   };
   /**
-   * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-   * @gqlArg `height: Int [272, 480, 147]`
+   * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+   * @gqlArg `height: Int [272, 480, 1080, 147]`
    */
   thumbnailURL: string;
   videoQualities: {
@@ -11861,7 +11856,7 @@ export type ClipCommentsExposure = {
   isCommentsEnabled: boolean;
   /**
    * @format uint32
-   * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+   * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
    */
   topLevelCommentCount: number;
   broadcaster: null | {
@@ -11929,6 +11924,168 @@ export type ClipEditEditClipMedia_EditClipMedia = {
   __typename: string;
 };
 
+export type ClipFeedClip = ClipCommentsExposure & {
+  /**
+   * @pattern ^[0-9]+$
+   * @example ["3942697259"]
+   */
+  id: ID;
+  /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+  slug: string;
+  /** @example ["xqc makes the wrong choice", "wow"] */
+  title: string;
+  /**
+   * @format uint32
+   * @example [44, 26, 25, 42, 30, 59, 36, 41, 60, 29]
+   */
+  durationSeconds: number;
+  /**
+   * @format uint32
+   * @example [957063, 957456, 899934, 944919, 773854]
+   */
+  viewCount: number;
+  isFeatured: boolean;
+  /**
+   * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0181c83-be87-4dab-ad46-15dde4d81647/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
+   * @gqlArg `width: Int [480, 86, 147, 260]`
+   * @gqlArg `height: Int [272, 45, 260, 147]`
+   */
+  thumbnailURL: string;
+  assets: {
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
+    id: ID;
+    /** @example ["SOURCE", "RECOMPOSED"] */
+    type: ClipAssetType;
+    /**
+     * @format float
+     * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
+     */
+    aspectRatio: number;
+    /**
+     * @format date-time
+     * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
+     */
+    createdAt: string;
+    /**
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
+     */
+    thumbnailURL: string;
+    __typename: "ClipAsset";
+  }[];
+  video: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["2323270866"]
+     */
+    id: ID;
+    __typename: "Video";
+  };
+  /**
+   * @format uint32
+   * @example [2694, 7644, 7897, 11412, 12062]
+   */
+  videoOffsetSeconds: null | number;
+  broadcaster: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+    displayName: string;
+    /**
+     * @format uri
+     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
+     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+     */
+    profileImageURL: string;
+    roles: null | {
+      isPartner: boolean;
+      __typename: "UserRoles";
+    };
+    stream: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["316180784725"]
+       */
+      id: ID;
+      __typename: "Stream";
+    };
+    __typename: "User";
+  };
+  curator: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+    displayName: string;
+    __typename: "User";
+  };
+  game: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["509672"]
+     */
+    id: ID;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
+    name: string;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+    displayName: string;
+    /** @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"] */
+    slug: string;
+    __typename: "Game";
+  };
+  contentClassificationLabels:
+    | null
+    | {
+        /** @example ["MatureGame", "ProfanityVulgarity"] */
+        id: ID;
+        /** @example ["Mature-rated game"] */
+        localizedName: string;
+        __typename: "ContentClassificationLabel";
+      }[];
+  contentClassificationLabelPolicyProperties: null | ContentClassificationLabelPoliciesFields;
+  previewThumbnailProperties: {
+    /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
+    blurReason: BlurReason;
+    __typename: "PreviewThumbnailProperties";
+  };
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ClipFeedRecommendations_FeedItems = {
+  id: ID;
+  fallbackCursor: UnknownValue;
+  /** ⚠️ Low confidence about: nullable */
+  isEndOfContent: null | boolean;
+  session:
+    | null
+    | ClipFeedRecommendations_FeedItemsSession
+    | ClipFeedRecommendations_FeedItemsSession[];
+  edges: {
+    id: ID;
+    node: null | {
+      __typename: "FeedClip";
+      content: null | (ClipFeedClip & { __typename: "Clip" });
+    };
+    __typename: string;
+  }[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ClipFeedRecommendations_FeedItemsSession = {
+  id: ID;
+  __typename: string;
+};
+
 export type ClipGuests = {
   guests: null | (null | GuestStarUser)[];
   __typename: "GuestStarParticipants";
@@ -11937,7 +12094,9 @@ export type ClipGuests = {
 /** ℹ️ Not real Twitch type name */
 export type ClipLanguage =
   | "AR"
+  | "ASL"
   | "BG"
+  | "CA"
   | "CS"
   | "DA"
   | "DE"
@@ -11948,11 +12107,14 @@ export type ClipLanguage =
   | "FR"
   | "HI"
   | "HU"
+  | "ID"
   | "IT"
   | "JA"
   | "KO"
+  | "MS"
   | "NL"
   | "NO"
+  | "OTHER"
   | "PL"
   | "PT"
   | "RO"
@@ -11960,10 +12122,12 @@ export type ClipLanguage =
   | "SK"
   | "SV"
   | "TH"
+  | "TL"
   | "TR"
   | "UK"
   | "VI"
-  | "ZH";
+  | "ZH"
+  | "ZH_HK";
 
 export type ClipLeaderboard = {
   /** @example ["clips-71092938", "clips-12826"] */
@@ -12002,11 +12166,11 @@ export type ClipLeaderboardClip = {
    */
   url: string;
   assets: {
-    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
     id: ID;
     /**
-     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-     * @gqlArg `height: Int [272, 480, 147]`
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
      */
     thumbnailURL: string;
     curator: null | {
@@ -12123,7 +12287,7 @@ export type ClipModalFragment = {
     title: null | string;
     __typename: "Video";
   };
-  /** @example ["EN", "ES", "RU"] */
+  /** @example ["EN", "ES", "ZH_HK", "RU"] */
   language: ClipLanguage;
   isPublished: boolean;
   __typename: "Clip";
@@ -12834,7 +12998,7 @@ export type CollectionEditorVideo = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   __typename: "Video";
@@ -13092,7 +13256,7 @@ export type CommonHooksSearchCategories_SearchCategories = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       tags: TagFragment[];
@@ -13932,11 +14096,11 @@ export type ContentClipsManagerClip = {
   viewCount: number;
   /**
    * @format uint32
-   * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+   * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
    */
   topLevelCommentCount: number;
   isCommentsEnabled: boolean;
-  /** @example ["EN", "ES", "RU"] */
+  /** @example ["EN", "ES", "ZH_HK", "RU"] */
   language: ClipLanguage;
   assets: ClipAssetFragment[];
   curator: null | {
@@ -13968,7 +14132,7 @@ export type ContentClipsManagerClip = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -14012,7 +14176,7 @@ export type ContentClipsManagerClip = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -15331,6 +15495,23 @@ export type CreateGameApplication_GameApplication = {
 };
 
 /** ℹ️ Not real Twitch type name */
+export type CreateHostTrainShareCode_CreateHostTrainShareCode = {
+  /** ⚠️ Low confidence about: nullable */
+  shareCode: null | string;
+  error:
+    | null
+    | CreateHostTrainShareCode_CreateHostTrainShareCodeError
+    | CreateHostTrainShareCode_CreateHostTrainShareCodeError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type CreateHostTrainShareCode_CreateHostTrainShareCodeError = {
+  code: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type CreateModComment_CreateModeratorComment = {
   comment: null | ModeratorComment;
   __typename: string;
@@ -15795,6 +15976,8 @@ export type CreateSponsorshipCampaign_CreateSponsorshipCampaignCampaignProducts 
 /** ℹ️ Not real Twitch type name */
 export type CreateSponsorshipCampaign_CreateSponsorshipCampaignError = {
   code: UnknownValue;
+  /** ⚠️ Low confidence about: nullable */
+  message: null | string;
   __typename: string;
 };
 
@@ -16040,7 +16223,7 @@ export type CreateVideoUpload_CreateVideoUpload = {
 };
 
 /** ℹ️ Not real Twitch type name */
-export type CreationState = "CREATED" | "FAILED";
+export type CreationState = "CREATED" | "CREATING" | "FAILED";
 
 export type CreatorAnnualRecap2023 = {
   id: ID;
@@ -17426,6 +17609,13 @@ export type CreatorWalletPromoEligibility_HasSpendableBalanceVideoBannerPromoEli
 };
 
 /** ℹ️ Not real Twitch type name */
+export type CreatorWalletRewardsProgressQuery_RewardsProgress = {
+  cumulativeSpendUSDCents: UnknownValue;
+  grantedUSDCents: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type CreditType = "NO_CREDIT_TYPE" | "PRIME_TOKEN" | "SUB_TOKEN";
 
 export type CrowdControlAlert = {
@@ -18392,7 +18582,7 @@ export type DashboardDropCampaign = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -19052,7 +19242,7 @@ export type DeleteClipComment_DeleteClipComment = {
     id: ID;
     /**
      * @format uint32
-     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
      */
     topLevelCommentCount: number;
     __typename: "Clip";
@@ -19342,6 +19532,29 @@ export type DeleteUserPasskey_DeleteUserPasskey = {
 
 /** ℹ️ Not real Twitch type name */
 export type DeleteUserPasskey_DeleteUserPasskeyError = {
+  code: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type DeleteUserViewedVideo_DeleteUserViewedVideo = {
+  video: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["2323270866"]
+     */
+    id: ID;
+    __typename: "Video";
+  };
+  error:
+    | null
+    | DeleteUserViewedVideo_DeleteUserViewedVideoError
+    | DeleteUserViewedVideo_DeleteUserViewedVideoError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type DeleteUserViewedVideo_DeleteUserViewedVideoError = {
   code: UnknownValue;
   __typename: string;
 };
@@ -20141,7 +20354,7 @@ export type DevQuestCampaignFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -20189,7 +20402,7 @@ export type DevQuestRewardFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -20423,7 +20636,7 @@ export type DirectoryCollectionStream = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
@@ -20590,7 +20803,7 @@ export type DirectoryPageGameStreamWithTagsNode = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
@@ -20671,21 +20884,6 @@ export type DisbandCollaborationGroup_DisbandCollaborationGroupError = {
 
 /** ℹ️ Not real Twitch type name */
 export type DiscountType = "DISCOUNT_TYPE_NONE" | "DISCOUNT_TYPE_PERCENT" | "DISCOUNT_TYPE_PRICE";
-
-/** ℹ️ Not real Twitch type name */
-export type DiscoveryFeedFollowUser_FollowUser = {
-  follow:
-    | null
-    | DiscoveryFeedFollowUser_FollowUserFollow
-    | DiscoveryFeedFollowUser_FollowUserFollow[];
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type DiscoveryFeedFollowUser_FollowUserFollow = {
-  disableNotifications: UnknownValue;
-  __typename: string;
-};
 
 /** ℹ️ Not real Twitch type name */
 export type DiscoveryPreferenceMutation_SetDiscoveryPreference = {
@@ -20929,7 +21127,7 @@ export type DropCampaign = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -21389,6 +21587,47 @@ export type DropsPrivateCallout_TimeBasedDropCampaign = {
 };
 
 /** ℹ️ Not real Twitch type name */
+export type DropsRewardOptions_DropsRewardOptions = {
+  id: ID;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format date-time
+   */
+  claimEndsAt: null | string;
+  options:
+    | null
+    | DropsRewardOptions_DropsRewardOptionsOptions
+    | DropsRewardOptions_DropsRewardOptionsOptions[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type DropsRewardOptions_DropsRewardOptionsOptions = {
+  id: ID;
+  /** ⚠️ Low confidence about: nullable */
+  name: null | string;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uri
+   */
+  imageURL: null | string;
+  /** ⚠️ Low confidence about: nullable */
+  isAvailable: null | boolean;
+  attributes:
+    | null
+    | DropsRewardOptions_DropsRewardOptionsOptionsAttributes
+    | DropsRewardOptions_DropsRewardOptionsOptionsAttributes[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type DropsRewardOptions_DropsRewardOptionsOptionsAttributes = {
+  key: UnknownValue;
+  value: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type DropsTrayClaimDropRewards_ClaimDropRewards = {
   status: UnknownValue;
   /** ⚠️ Low confidence about: nullable */
@@ -21438,6 +21677,7 @@ export type EarnedDropReward = {
     | null
     | EarnedDropReward_EarnedDropRewardCampaign
     | EarnedDropReward_EarnedDropRewardCampaign[];
+  group: null | EarnedDropReward_EarnedDropRewardGroup | EarnedDropReward_EarnedDropRewardGroup[];
   status: UnknownValue;
   /**
    * ⚠️ Low confidence about: nullable
@@ -21460,6 +21700,12 @@ export type EarnedDropReward_EarnedDropRewardCampaign = {
    */
   detailsURL: null | string;
   ownerType: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type EarnedDropReward_EarnedDropRewardGroup = {
+  id: ID;
   __typename: string;
 };
 
@@ -21542,7 +21788,7 @@ export type EditBroadcastCategoryDropdownSearch_SearchCategories = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -21991,7 +22237,7 @@ export type EditVideoPropertiesModalVideo = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -22033,6 +22279,18 @@ export type EditVideoPropertiesModalVideo_VideoRenditionFormats = {
    * @format date-time
    */
   deleteAt: null | string;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type EjectTrain_EjectTrain = {
+  error: null | EjectTrain_EjectTrainError | EjectTrain_EjectTrainError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type EjectTrain_EjectTrainError = {
+  code: UnknownValue;
   __typename: string;
 };
 
@@ -25220,7 +25478,7 @@ export type FFZSearchCategory_SearchCategories = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       __typename: "Game";
@@ -25521,495 +25779,198 @@ export type FeaturedUpcomingStreamsOptions = {
   utcOffsetMinutes?: null | number;
 };
 
-export type FeedClipFragment = {
-  content: null | FeedClipFragment_FeedClipContent | FeedClipFragment_FeedClipContent[];
-  __typename: "FeedClip";
-};
-
-/** ℹ️ Not real Twitch type name */
-export type FeedClipFragment_FeedClipContent = {
-  id: ID;
-  broadcaster: null | {
+export type FeedContentFragment = {
+  content: null | {
     /**
      * @pattern ^[0-9]+$
-     * @example ["23161357"]
+     * @example ["3942697259"]
      */
     id: ID;
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
+    /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+    slug: string;
     /**
      * @format uri
-     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+     * @example ["https://www.twitch.tv/xqc/clip/DeliciousDelightfulPicklesWOOP", "https://www.twitch.tv/xqc/clip/NimbleProductiveAsparagusHeyGuys-s77ZvN10Yr-O2sfo"]
      */
-    profileImageURL: string;
-    /**
-     * @pattern ^[0-9a-fA-F]{6}$
-     * @example ["5C16C5", "DC0D15", "F1E9A4", "FAB3FF", "FFD37A", "FFBF00", "2D2628"]
-     */
-    primaryColorHex: null | string;
-    roles: null | {
-      isPartner: boolean;
-      __typename: "UserRoles";
-    };
-    stream: null | {
-      /**
-       * @pattern ^[0-9]+$
-       * @example ["316180784725"]
-       */
-      id: ID;
-      /**
-       * @format uint32
-       * @example [0, 129, 131, 322, 29438, 11854]
-       */
-      viewersCount: number;
-      codec: UnknownValue;
-      isDualFormat: boolean;
-      /**
-       * @format uint32
-       * @example [0, 1080, 1440, 720, 864, 936, 900, 540, 532, 810, 576]
-       */
-      height: number;
-      /**
-       * @format uint32
-       * @example [0, 1920, 2560, 1280, 1536, 1724]
-       */
-      width: number;
-      __typename: "Stream";
-    };
-    self: null | {
-      follower: null | {
-        /**
-         * @format date-time
-         * @example ["2015-11-22T18:41:17Z", "2024-12-03T19:40:54Z"]
-         */
-        followedAt: string;
-        __typename: "FollowerEdge";
-      };
-      __typename: "UserSelfConnection";
-    };
-    channel: {
-      /**
-       * @pattern ^[0-9]+$
-       * @example ["26490481"]
-       */
-      id: ID;
-      clipsSettings: {
-        isClipCommentsEnabled: boolean;
-        __typename: "ChannelClipsSettings";
-      };
-      __typename: "Channel";
-    };
-    __typename: "User";
-  };
-  curator: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
-    __typename: "User";
-  };
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format date-time
-   */
-  createdAt: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  durationSeconds: null | number;
-  game: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["509672"]
-     */
-    id: ID;
-    /** @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"] */
-    slug: string;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
-    displayName: string;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
-    name: string;
-    __typename: "Game";
-  };
-  broadcastIdentifier: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["319108158181"]
-     */
-    id: ID;
-    __typename: "BroadcastIdOnly";
-  };
-  /** ⚠️ Low confidence about: nullable */
-  slug: null | string;
-  /** ⚠️ Low confidence about: nullable */
-  title: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  viewCount: null | number;
-  /** ⚠️ Low confidence about: nullable */
-  isFeatured: null | boolean;
-  /** ⚠️ Low confidence about: nullable */
-  isAutoCurated: null | boolean;
-  /** ⚠️ Low confidence about: nullable */
-  isCommentsEnabled: null | boolean;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  topLevelCommentCount: null | number;
-  guestStarParticipants: null | {
-    host: null | FeedClipGuestStarUserFragment;
-    guests: null | (null | FeedClipGuestStarUserFragment)[];
-    __typename: "GuestStarParticipants";
-  };
-  assets: null | FeedClipFragment_FeedClipContentAssets | FeedClipFragment_FeedClipContentAssets[];
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type FeedClipFragment_FeedClipContentAssets = {
-  id: ID;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format float
-   */
-  aspectRatio: null | number;
-  type: UnknownValue;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format date-time
-   */
-  createdAt: null | string;
-  creationState: UnknownValue;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   * @gqlArg `height: Int [360]`
-   */
-  thumbnailURL: null | string;
-  videoQualities:
-    | null
-    | (null | {
-        /**
-         * ⚠️ Low confidence about: nullable
-         * @format uint32
-         */
-        bitrate: null | number;
-        codecs: UnknownValue;
-        /**
-         * ⚠️ Low confidence about: nullable
-         * @format uint32
-         */
-        height: null | number;
-        /**
-         * ⚠️ Low confidence about: nullable
-         * @format uint32
-         */
-        width: null | number;
-        videoCodec: UnknownValue;
-        frameRate: UnknownValue;
-        quality: UnknownValue;
-        /**
-         * ⚠️ Low confidence about: nullable
-         * @format uri
-         */
-        sourceURL: null | string;
-        __typename: string;
-      })[];
-  __typename: string;
-};
-
-export type FeedClipGuestStarUserFragment = {
-  /**
-   * @pattern ^[0-9]+$
-   * @example ["23161357"]
-   */
-  id: ID;
-  /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-  login: string;
-  /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-  displayName: string;
-  /**
-   * @format uri
-   * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-   * @gqlArg `width: Int [50, 70, 300, 28, 150]`
-   */
-  profileImageURL: string;
-  stream: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["316180784725"]
-     */
-    id: ID;
+    url: string;
+    /** @example ["xqc makes the wrong choice", "wow"] */
+    title: string;
     /**
      * @format uint32
-     * @example [0, 129, 131, 322, 29438, 11854]
+     * @example [957063, 957456, 899934, 944919, 773854]
      */
-    viewersCount: number;
-    __typename: "Stream";
-  };
-  self: null | {
-    follower: null | {
+    viewCount: number;
+    /** @example ["EN", "ES", "ZH_HK", "RU"] */
+    language: ClipLanguage;
+    isAutoCurated: boolean;
+    curator: null | {
       /**
-       * @format date-time
-       * @example ["2015-11-22T18:41:17Z", "2024-12-03T19:40:54Z"]
+       * @pattern ^[0-9]+$
+       * @example ["23161357"]
        */
-      followedAt: string;
-      __typename: "FollowerEdge";
+      id: ID;
+      /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+      login: string;
+      /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+      displayName: string;
+      __typename: "User";
     };
-    __typename: "UserSelfConnection";
-  };
-  __typename: "User";
-};
-
-export type FeedCollaboratorUserFragment = {
-  /**
-   * @pattern ^[0-9]+$
-   * @example ["23161357"]
-   */
-  id: ID;
-  /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-  login: string;
-  /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-  displayName: string;
-  /**
-   * @format uri
-   * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-   * @gqlArg `width: Int [50, 70, 300, 28, 150]`
-   */
-  profileImageURL: string;
-  stream: null | {
+    game: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["509672"]
+       */
+      id: ID;
+      /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
+      name: string;
+      /**
+       * @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"]
+       * @aliasFor slug
+       */
+      categorySlug: string;
+      __typename: "Game";
+    };
+    broadcaster: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["23161357"]
+       */
+      id: ID;
+      /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+      login: string;
+      /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+      displayName: string;
+      /**
+       * @format uri
+       * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
+       * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+       */
+      profileImageURL: string;
+      /**
+       * @pattern ^[0-9a-fA-F]{6}$
+       * @example ["5C16C5", "DC0D15", "F1E9A4", "FAB3FF", "FFD37A", "FFBF00", "2D2628"]
+       */
+      primaryColorHex: null | string;
+      roles: null | {
+        isPartner: boolean;
+        __typename: "UserRoles";
+      };
+      __typename: "User";
+    };
     /**
-     * @pattern ^[0-9]+$
-     * @example ["316180784725"]
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0181c83-be87-4dab-ad46-15dde4d81647/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
+     * @gqlArg `width: Int [480, 86, 147, 260]`
+     * @gqlArg `height: Int [272, 45, 260, 147]`
      */
-    id: ID;
+    thumbnailURL: string;
+    /**
+     * @format date-time
+     * @example ["2020-12-09T19:18:10Z", "2021-04-04T21:34:33Z"]
+     */
+    createdAt: string;
     /**
      * @format uint32
-     * @example [0, 129, 131, 322, 29438, 11854]
+     * @example [44, 26, 25, 42, 30, 59, 36, 41, 60, 29]
      */
-    viewersCount: number;
-    __typename: "Stream";
-  };
-  self: null | {
-    follower: null | {
-      /**
-       * @format date-time
-       * @example ["2015-11-22T18:41:17Z", "2024-12-03T19:40:54Z"]
-       */
-      followedAt: string;
-      __typename: "FollowerEdge";
+    durationSeconds: number;
+    previewThumbnailProperties: {
+      /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
+      blurReason: BlurReason;
+      __typename: "PreviewThumbnailProperties";
     };
-    __typename: "UserSelfConnection";
+    __typename: "Clip";
   };
-  __typename: "User";
-};
-
-export type FeedContentFragment = {
-  content: null | FeedContentFragment_FeedClipContent | FeedContentFragment_FeedClipContent[];
   __typename: "FeedClip";
 };
 
 export type FeedContentFragmentPostPlay = {
-  content:
-    | null
-    | FeedContentFragmentPostPlay_FeedClipContent
-    | FeedContentFragmentPostPlay_FeedClipContent[];
-  __typename: "FeedClip";
-};
-
-/** ℹ️ Not real Twitch type name */
-export type FeedContentFragmentPostPlay_FeedClipContent = {
-  id: ID;
-  /** ⚠️ Low confidence about: nullable */
-  slug: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   */
-  url: null | string;
-  /** ⚠️ Low confidence about: nullable */
-  title: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  viewCount: null | number;
-  language: UnknownValue;
-  curator: null | {
+  content: null | {
     /**
      * @pattern ^[0-9]+$
-     * @example ["23161357"]
+     * @example ["3942697259"]
      */
     id: ID;
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
-    __typename: "User";
-  };
-  game: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["509672"]
-     */
-    id: ID;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
-    name: string;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
-    displayName: string;
-    /**
-     * @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"]
-     * @aliasFor slug
-     */
-    categorySlug: string;
-    __typename: "Game";
-  };
-  broadcaster: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
-    __typename: "User";
-  };
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   * @gqlArg `width: Int [480]`
-   * @gqlArg `height: Int [272]`
-   */
-  thumbnailURL: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format date-time
-   */
-  createdAt: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  durationSeconds: null | number;
-  previewThumbnailProperties: null | {
-    /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
-    blurReason: BlurReason;
-    __typename: "PreviewThumbnailProperties";
-  };
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type FeedContentFragment_FeedClipContent = {
-  id: ID;
-  /** ⚠️ Low confidence about: nullable */
-  slug: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   */
-  url: null | string;
-  /** ⚠️ Low confidence about: nullable */
-  title: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  viewCount: null | number;
-  language: UnknownValue;
-  /** ⚠️ Low confidence about: nullable */
-  isAutoCurated: null | boolean;
-  curator: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
-    __typename: "User";
-  };
-  game: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["509672"]
-     */
-    id: ID;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
-    name: string;
-    /**
-     * @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"]
-     * @aliasFor slug
-     */
-    categorySlug: string;
-    __typename: "Game";
-  };
-  broadcaster: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
+    /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+    slug: string;
     /**
      * @format uri
-     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+     * @example ["https://www.twitch.tv/xqc/clip/DeliciousDelightfulPicklesWOOP", "https://www.twitch.tv/xqc/clip/NimbleProductiveAsparagusHeyGuys-s77ZvN10Yr-O2sfo"]
      */
-    profileImageURL: string;
+    url: string;
+    /** @example ["xqc makes the wrong choice", "wow"] */
+    title: string;
     /**
-     * @pattern ^[0-9a-fA-F]{6}$
-     * @example ["5C16C5", "DC0D15", "F1E9A4", "FAB3FF", "FFD37A", "FFBF00", "2D2628"]
+     * @format uint32
+     * @example [957063, 957456, 899934, 944919, 773854]
      */
-    primaryColorHex: null | string;
-    roles: null | {
-      isPartner: boolean;
-      __typename: "UserRoles";
+    viewCount: number;
+    /** @example ["EN", "ES", "ZH_HK", "RU"] */
+    language: ClipLanguage;
+    curator: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["23161357"]
+       */
+      id: ID;
+      /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+      login: string;
+      /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+      displayName: string;
+      __typename: "User";
     };
-    __typename: "User";
+    game: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["509672"]
+       */
+      id: ID;
+      /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
+      name: string;
+      /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+      displayName: string;
+      /**
+       * @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"]
+       * @aliasFor slug
+       */
+      categorySlug: string;
+      __typename: "Game";
+    };
+    broadcaster: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["23161357"]
+       */
+      id: ID;
+      /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+      login: string;
+      /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+      displayName: string;
+      __typename: "User";
+    };
+    /**
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0181c83-be87-4dab-ad46-15dde4d81647/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
+     * @gqlArg `width: Int [480, 86, 147, 260]`
+     * @gqlArg `height: Int [272, 45, 260, 147]`
+     */
+    thumbnailURL: string;
+    /**
+     * @format date-time
+     * @example ["2020-12-09T19:18:10Z", "2021-04-04T21:34:33Z"]
+     */
+    createdAt: string;
+    /**
+     * @format uint32
+     * @example [44, 26, 25, 42, 30, 59, 36, 41, 60, 29]
+     */
+    durationSeconds: number;
+    previewThumbnailProperties: {
+      /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
+      blurReason: BlurReason;
+      __typename: "PreviewThumbnailProperties";
+    };
+    __typename: "Clip";
   };
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   * @gqlArg `width: Int [480]`
-   * @gqlArg `height: Int [272]`
-   */
-  thumbnailURL: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format date-time
-   */
-  createdAt: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  durationSeconds: null | number;
-  previewThumbnailProperties: null | {
-    /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
-    blurReason: BlurReason;
-    __typename: "PreviewThumbnailProperties";
-  };
-  __typename: string;
+  __typename: "FeedClip";
 };
 
 /** ℹ️ Not real Twitch type name */
@@ -26064,221 +26025,6 @@ export type FeedLocation =
   | "MOBILE_BROWSE_CLIPS"
   | "MOBILE_BROWSE_LIVE"
   | "UNKNOWN";
-
-export type FeedStreamFragment = {
-  content: null | FeedStreamFragment_FeedStreamContent | FeedStreamFragment_FeedStreamContent[];
-  __typename: "FeedStream";
-};
-
-/** ℹ️ Not real Twitch type name */
-export type FeedStreamFragment_ChannelCollaboration = {
-  id: ID;
-  collaborators:
-    | null
-    | (null | {
-        id: ID;
-        user: null | FeedCollaboratorUserFragment;
-        __typename: "Collaborator";
-      })[];
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type FeedStreamFragment_FeedStreamContent = {
-  id: ID;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  viewersCount: null | number;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  collaborationViewersCount: null | number;
-  costreamDetails: null | {
-    /** @example ["ORGANIZER", "COSTREAMER"] */
-    role: CostreamDetailsRole;
-    /**
-     * @format uint32
-     * @example [53318, 665, 54790, 55713, 54158]
-     */
-    totalViewersCount: number;
-    organizer: null | {
-      /**
-       * @pattern ^[0-9]+$
-       * @example ["23161357"]
-       */
-      id: ID;
-      stream: null | {
-        /**
-         * @pattern ^[0-9]+$
-         * @example ["316180784725"]
-         */
-        id: ID;
-        __typename: "Stream";
-      };
-      __typename: "User";
-    };
-    __typename: "CostreamDetails";
-  };
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   * @aliasFor previewImageURL
-   * @gqlArg `width: Int [360]`
-   * @gqlArg `height: Int [640]`
-   */
-  previewImageURL: null | string;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uri
-   * @aliasFor previewImageURL
-   * @gqlArg `width: Int [360]`
-   * @gqlArg `height: Int [640]`
-   */
-  previewImageURLVertical: null | string;
-  /** ⚠️ Low confidence about: nullable */
-  isDualFormat: null | boolean;
-  /** ⚠️ Low confidence about: nullable */
-  isEncrypted: null | boolean;
-  codec: UnknownValue;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  height: null | number;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  width: null | number;
-  type: UnknownValue;
-  playbackAccessToken: null | {
-    /** @example ["deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"] */
-    signature: string;
-    /** @example ["{\"authorization\":{\"forbidden\":false,\"reason\":\"\"},\"clip_uri\":\"https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/360/index.mp4\",\"clip_slug\":\"DeliciousDelightfulPicklesWOOP\",\"device_id\":null,\"expires\":1792252612,\"user_id\":\"\",\"version\":3}"] */
-    value: string;
-    authorization: {
-      /** @example ["NONE", "GEOBLOCKED"] */
-      forbiddenReasonCode: ForbiddenReasonCode;
-      __typename: "PlaybackAccessTokenAuthorization";
-    };
-    __typename: "PlaybackAccessToken";
-  };
-  game: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["509672"]
-     */
-    id: ID;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
-    name: string;
-    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
-    displayName: string;
-    /** @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"] */
-    slug: string;
-    __typename: "Game";
-  };
-  freeformTags:
-    | null
-    | (null | {
-        /** @example ["fft:CHANNEL:71092938:0", "fft:CHANNEL:71092938:1"] */
-        id: ID;
-        /** @example ["English", "femboy", "Speedrun", "Русский", "Уют", "Образование", "Женщина"] */
-        name: string;
-        __typename: "FreeformTag";
-      })[];
-  contentClassificationLabels: null | {
-    /** @example ["MatureGame", "ProfanityVulgarity"] */
-    id: ID;
-    /** @example ["Mature-rated game"] */
-    localizedName: string;
-    __typename: "ContentClassificationLabel";
-  };
-  contentClassificationLabelPolicyProperties: null | {
-    signPostProperties: {
-      /** @example ["SIGN_POST_NOT_REQUIRED"] */
-      signPost: SignPost;
-      contentClassificationLabels: UnknownValue[];
-      __typename: "ContentClassificationLabelPolicySignPostProperties";
-    };
-    contentGateProperties: {
-      /** @example ["CONTENT_GATE_NOT_REQUIRED"] */
-      contentGate: ContentGate;
-      __typename: "ContentClassificationLabelPolicyContentGateProperties";
-    };
-    __typename: "ContentClassificationLabelPolicyProperties";
-  };
-  contentPolicyProperties: null | {
-    hasBrandedContent: boolean;
-    __typename: "ContentPolicyProperties";
-  };
-  broadcaster: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /**
-     * @pattern ^[0-9a-fA-F]{6}$
-     * @example ["5C16C5", "DC0D15", "F1E9A4", "FAB3FF", "FFD37A", "FFBF00", "2D2628"]
-     */
-    primaryColorHex: null | string;
-    roles: null | {
-      isPartner: boolean;
-      isParticipatingDJ: boolean;
-      __typename: "UserRoles";
-    };
-    broadcastSettings: {
-      /**
-       * @pattern ^[0-9]+$
-       * @example ["71092938"]
-       */
-      id: ID;
-      /** @example ["", "Blind playthrough of Terraria! Permadeath and Expert mode!", "BOO! DRUM AND BASS! gogo yubari/killbill 🩸 (˵◝ ⩊  ◜˵マ !discord"] */
-      title: string;
-      __typename: "BroadcastSettings";
-    };
-    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-    login: string;
-    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-    displayName: string;
-    /**
-     * @format uri
-     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
-     */
-    profileImageURL: string;
-    self: null | {
-      canFollow: boolean;
-      follower: null | {
-        disableNotifications: boolean;
-        /**
-         * @format date-time
-         * @example ["2015-11-22T18:41:17Z", "2024-12-03T19:40:54Z"]
-         */
-        followedAt: string;
-        __typename: "FollowerEdge";
-      };
-      __typename: "UserSelfConnection";
-    };
-    channel: {
-      /**
-       * @pattern ^[0-9]+$
-       * @example ["26490481"]
-       */
-      id: ID;
-      collaboration:
-        | null
-        | FeedStreamFragment_ChannelCollaboration
-        | FeedStreamFragment_ChannelCollaboration[];
-      __typename: "Channel";
-    };
-    __typename: "User";
-  };
-  __typename: string;
-};
 
 /** ℹ️ Not real Twitch type name */
 export type FetchAdsServiceFetchAds_AdFeedbackInfo = {
@@ -26362,6 +26108,10 @@ export type FetchAdsServiceFetchAds_FetchedDisplayAdAds = {
     | FetchAdsServiceFetchAds_SkanMetadata
     | FetchAdsServiceFetchAds_SkanMetadata[];
   appMetadata: null | FetchAdsServiceFetchAds_AppMetadata | FetchAdsServiceFetchAds_AppMetadata[];
+  liveShoppingMetadata:
+    | null
+    | FetchAdsServiceFetchAds_LiveShoppingMetadata
+    | FetchAdsServiceFetchAds_LiveShoppingMetadata[];
   __typename: string;
 };
 
@@ -26375,6 +26125,12 @@ export type FetchAdsServiceFetchAds_Fidelities = {
    */
   signedAt: null | string;
   signature: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type FetchAdsServiceFetchAds_LiveShoppingMetadata = {
+  asins: UnknownValue;
   __typename: string;
 };
 
@@ -26422,7 +26178,7 @@ export type FetchedGame = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   __typename: "Game";
@@ -26890,7 +26646,7 @@ export type Game = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /** @aliasFor tags */
@@ -26914,7 +26670,7 @@ export type GameChangeDetails = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -27020,7 +26776,7 @@ export type GameSelectorSearchCategories_SearchCategories = {
 
 export type GameStreamOptions = {
   /** @example ["EN", "ID", "CA", "DA", "DE", "ES", "FR", "IT", "HU", "NL", "NO", "PL", "PT", "RO", "SK", "FI", "SV", "TL", "VI", "TR", "CS", "EL", "BG", "RU", "UK", "AR", "MS", "HI", "TH", "ZH", "JA", "KO", "ASL", "OTHER"] */
-  broadcasterLanguages?: null | BroadcasterLanguages[];
+  broadcasterLanguages?: null | ClipLanguage[];
   /** @example ["DropsEnabeled", "AskMeAnything", "DropsEnabled", "GTARP"] */
   freeformTags?: null | string[];
   /** @example ["SUB_ONLY_LIVE"] */
@@ -27203,7 +26959,7 @@ export type GenericSearchCategoriesEdgeFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /**
@@ -27659,7 +27415,7 @@ export type GetHostSettings_HostSettings = {
 };
 
 /** ℹ️ Not real Twitch type name */
-export type GetInstagramConnection_Instagram = {
+export type GetInstagramConnection_AccountConnectionSetInstagram = {
   username: UnknownValue;
   __typename: string;
 };
@@ -28385,6 +28141,20 @@ export type GifSettingsPageUpdateChannelBenefitState_UpdateChannelBenefitState =
   };
   /** ⚠️ Low confidence about: nullable */
   affectedProductIDs: null | (null | ID)[];
+  error: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type GifSettingsPageUpdateChannelGifSettings_UpdateChannelGifSettings = {
+  channel: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["26490481"]
+     */
+    id: ID;
+    __typename: "Channel";
+  };
   error: UnknownValue;
   __typename: string;
 };
@@ -29817,7 +29587,7 @@ export type HomeShelfGame = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -29890,7 +29660,7 @@ export type HomeShelfVideosVideo = {
   publishedAt: string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -29942,7 +29712,7 @@ export type HomeShelfVideosVideo = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -30097,6 +29867,80 @@ export type HostTrainContent_Station = {
 export type HostTrainPoll_HostTrain = {
   id: ID;
   openPoll: null | HostTrainPoll_OpenPoll | HostTrainPoll_OpenPoll[];
+  lastResolvedPoll: null | HostTrainPoll_LastResolvedPoll | HostTrainPoll_LastResolvedPoll[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainPoll_LastResolvedPoll = {
+  id: ID;
+  choices: null | HostTrainPoll_LastResolvedPollChoices | HostTrainPoll_LastResolvedPollChoices[];
+  outcome: null | HostTrainPoll_LastResolvedPollOutcome | HostTrainPoll_LastResolvedPollOutcome[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainPoll_LastResolvedPollChoices = {
+  id: ID;
+  kind: UnknownValue;
+  restrictions: UnknownValue;
+  channel:
+    | null
+    | HostTrainPoll_LastResolvedPollChoicesChannel
+    | HostTrainPoll_LastResolvedPollChoicesChannel[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainPoll_LastResolvedPollChoicesChannel = {
+  id: ID;
+  /** ⚠️ Low confidence about: nullable */
+  login: null | string;
+  /** ⚠️ Low confidence about: nullable */
+  displayName: null | string;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uri
+   * @gqlArg `width: Int [50]`
+   */
+  profileImageURL: null | string;
+  stream: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["316180784725"]
+     */
+    id: ID;
+    /**
+     * @format uint32
+     * @example [0, 129, 131, 322, 29438, 11854]
+     */
+    viewersCount: number;
+    game: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["509672"]
+       */
+      id: ID;
+      /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+      displayName: string;
+      __typename: "Game";
+    };
+    __typename: "Stream";
+  };
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainPoll_LastResolvedPollOutcome = {
+  kind: UnknownValue;
+  channel: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["26490481"]
+     */
+    id: ID;
+    __typename: "Channel";
+  };
   __typename: string;
 };
 
@@ -30111,6 +29955,7 @@ export type HostTrainPoll_OpenPoll = {
 export type HostTrainPoll_OpenPollChoices = {
   id: ID;
   kind: UnknownValue;
+  restrictions: UnknownValue;
   channel: null | {
     /**
      * @pattern ^[0-9]+$
@@ -30127,8 +29972,73 @@ export type HostTrainPoll_OpenPollChoices = {
      * @gqlArg `width: Int [50, 70, 300, 28, 150]`
      */
     profileImageURL: string;
+    stream: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["316180784725"]
+       */
+      id: ID;
+      /**
+       * @format uint32
+       * @example [0, 129, 131, 322, 29438, 11854]
+       */
+      viewersCount: number;
+      game: null | {
+        /**
+         * @pattern ^[0-9]+$
+         * @example ["509672"]
+         */
+        id: ID;
+        /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+        displayName: string;
+        __typename: "Game";
+      };
+      __typename: "Stream";
+    };
     __typename: "User";
   };
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainReportTrain_HostTrain = {
+  id: ID;
+  endReason: UnknownValue;
+  station: null | HostTrainReportTrain_Station | HostTrainReportTrain_Station[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainReportTrain_Station = {
+  channel: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    __typename: "User";
+  };
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainStationRestriction_ChannelRestriction = {
+  id: ID;
+  type: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type HostTrainStationRestrictions_HostTrainStationRestrictions = {
+  channel: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["26490481"]
+     */
+    id: ID;
+    __typename: "Channel";
+  };
+  restrictions: UnknownValue;
   __typename: string;
 };
 
@@ -30799,7 +30709,7 @@ export type InsightsUserFragment = {
   followers: {
     /**
      * @format uint32
-     * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+     * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
      */
     totalCount: null | number;
     __typename: "FollowerConnection";
@@ -31609,7 +31519,7 @@ export type LiveChannelFragment = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       __typename: "Game";
@@ -31894,6 +31804,8 @@ export type LiveShoppingProductSummaries_LiveShoppingProductSummaries = {
   isAuthenticated: null | boolean;
   /** ⚠️ Low confidence about: nullable */
   cursor: null | Cursor;
+  /** ⚠️ Low confidence about: nullable */
+  isAmazonLiveBroadcastActive: null | boolean;
   productSummaries:
     | null
     | (null | {
@@ -33520,7 +33432,7 @@ export type MwebChannelFeaturedCardVideoFragment = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -33860,7 +33772,7 @@ export type MwebChannelSchedulePageScheduleSegmentCardSegmentFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -33927,7 +33839,7 @@ export type MwebChannelVODPageRelatedVODFragment = {
   previewThumbnailURL: string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -34388,7 +34300,7 @@ export type MwebGameCard = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -34659,39 +34571,6 @@ export type MwebStreamCardHorizontalFragment_ChannelCollaboration = {
   __typename: string;
 };
 
-/** ℹ️ Not real Twitch type name */
-export type MwebSubfeedByIdQuery_LocationAttributes = {
-  categoryIDAllowlist: UnknownValue;
-  collectionIDAllowlist: UnknownValue;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebSubfeedsQuery_LocationAttributes = {
-  categoryIDAllowlist: UnknownValue;
-  collectionIDAllowlist: UnknownValue;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebSubfeedsQuery_Subfeeds = {
-  edges: {
-    node: null | {
-      id: ID;
-      /** ⚠️ Low confidence about: nullable */
-      name: null | string;
-      feedLocation: UnknownValue;
-      locationAttributes:
-        | null
-        | MwebSubfeedsQuery_LocationAttributes
-        | MwebSubfeedsQuery_LocationAttributes[];
-      __typename: "Subfeed";
-    };
-    __typename: string;
-  }[];
-  __typename: string;
-};
-
 export type MwebUserCardFragment = {
   /**
    * @pattern ^[0-9]+$
@@ -34729,118 +34608,46 @@ export type MwebUserCardFragment = {
   __typename: "User";
 };
 
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedItemsQuery_FeedItems = {
-  session:
-    | null
-    | MwebVerticalFeedItemsQuery_FeedItemsSession
-    | MwebVerticalFeedItemsQuery_FeedItemsSession[];
+export type MwebVerticalShelf = {
+  /** @example ["provider-music-streams-1", "provider-djs-1"] */
   id: ID;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  recommendedLimit: null | number;
-  fallbackCursor: UnknownValue;
-  /** ⚠️ Low confidence about: nullable */
-  isEndOfContent: null | boolean;
-  /** ⚠️ Low confidence about: nullable */
-  shouldNotDedupe: null | boolean;
-  pageInfo: null | {
-    hasNextPage: boolean;
-    __typename: "PageInfo";
+  title: null | {
+    /** @example ["TopLiveChannelsYouMayLikeLoggedOut", "TopGamesForYou", "just-chatting-irl-streams", "TopLiveChannelsYouMayLike", "stream-o-ween", "moba-games", "drops-enabled"] */
+    key: string;
+    /** @example ["Live on Twitch", "Recommended categories"] */
+    fallbackLocalizedTitle: string;
+    __typename: "ShelfTitle";
   };
-  edges: {
-    id: ID;
-    /** ⚠️ Low confidence about: nullable */
-    cursor: null | Cursor;
-    node:
-      | null
-      | FeedClipFragment
-      | FeedStreamFragment
-      | {
-          id: ID;
-          /** ⚠️ Low confidence about: nullable */
-          adSessionID: null | ID;
-          type: UnknownValue;
-          context: UnknownValue;
-          __typename: "FeedAd";
-        };
-    __typename: string;
-  }[];
-  watchBehavior:
-    | null
-    | MwebVerticalFeedItemsQuery_WatchBehavior
-    | MwebVerticalFeedItemsQuery_WatchBehavior[];
-  adContext: UnknownValue;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedItemsQuery_FeedItemsSession = {
-  id: ID;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedItemsQuery_WatchBehavior = {
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  maxStreamWatchSeconds: null | number;
-  watchFireBehavior: null | {
-    __typename: "Breakpoints";
-    watchInteractionIntervals:
-      | null
-      | MwebVerticalFeedItemsQuery_WatchInteractionIntervals
-      | MwebVerticalFeedItemsQuery_WatchInteractionIntervals[];
+  content: {
+    edges: {
+      trackingID: ID;
+      node:
+        | null
+        | (MwebStreamCard & {
+            /**
+             * @pattern ^[0-9]+$
+             * @example ["316180784725"]
+             */
+            id: ID;
+          })
+        | (MwebGameCard & {
+            /**
+             * @pattern ^[0-9]+$
+             * @example ["509672"]
+             */
+            id: ID;
+          })
+        | { __typename: "Clip" }
+        | { __typename: "Directory" }
+        | { __typename: "StoryPreview" }
+        | { __typename: "Tag" }
+        | { __typename: "User" }
+        | { __typename: "Video" };
+      __typename: "ShelfContentEdge";
+    }[];
+    __typename: "ShelfContentConnection";
   };
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedItemsQuery_WatchInteractionIntervals = {
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  intervalSeconds: null | number;
-  /**
-   * ⚠️ Low confidence about: nullable
-   * @format uint32
-   */
-  durationSeconds: null | number;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedReportFeedInteractions_ReportFeedInteractions = {
-  id: ID;
-  session:
-    | null
-    | MwebVerticalFeedReportFeedInteractions_ReportFeedInteractionsSession
-    | MwebVerticalFeedReportFeedInteractions_ReportFeedInteractionsSession[];
-  interactions:
-    | null
-    | MwebVerticalFeedReportFeedInteractions_ReportFeedInteractionsInteractions
-    | MwebVerticalFeedReportFeedInteractions_ReportFeedInteractionsInteractions[];
-  /** ⚠️ Low confidence about: nullable */
-  isFetchNeeded: null | boolean;
-  error: UnknownValue;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedReportFeedInteractions_ReportFeedInteractionsInteractions = {
-  id: ID;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
-export type MwebVerticalFeedReportFeedInteractions_ReportFeedInteractionsSession = {
-  id: ID;
-  __typename: string;
+  __typename: "VerticalShelf";
 };
 
 export type MwebVideoCard = {
@@ -34867,7 +34674,7 @@ export type MwebVideoCard = {
   lengthSeconds: number;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    * @aliasFor viewCount
    */
   videoViewCount: number;
@@ -34887,7 +34694,7 @@ export type MwebVideoCard = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
@@ -35126,6 +34933,16 @@ export type NeoCheermote = {
 };
 
 /** ℹ️ Not real Twitch type name */
+export type NewAllCampaignsCampaignDetails_CurrentWindow = {
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format date-time
+   */
+  expiresAt: null | string;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type NewAllCampaignsCampaignDetails_RewardGroupsSelf = {
   status: UnknownValue;
   currentMinutesWatched: UnknownValue;
@@ -35136,6 +34953,10 @@ export type NewAllCampaignsCampaignDetails_RewardGroupsSelf = {
    * @format uint32
    */
   grantCount: null | number;
+  currentWindow:
+    | null
+    | NewAllCampaignsCampaignDetails_CurrentWindow
+    | NewAllCampaignsCampaignDetails_CurrentWindow[];
   __typename: string;
 };
 
@@ -35288,7 +35109,7 @@ export type NotificationSettingsFollowEdge = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -35378,7 +35199,7 @@ export type OcpTopSlotVideo = {
   lengthSeconds: number;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   owner: null | {
@@ -35502,7 +35323,7 @@ export type OfflineEmbedVODAndSchedule_SegmentList = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -35553,7 +35374,7 @@ export type OnboardingChannelFragment = {
   followers: {
     /**
      * @format uint32
-     * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+     * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
      */
     totalCount: null | number;
     __typename: "FollowerConnection";
@@ -35619,7 +35440,7 @@ export type OnboardingGameFragment = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /**
@@ -36058,7 +35879,14 @@ export type OnsiteNotificationsEdgeExtraFragment =
       id: ID;
       __typename: "OnsiteNotificationRecap";
     }
-  | OnsiteNotificationsEdgeExtraFragmentUser;
+  | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["23161357"]
+       */
+      id: ID;
+      __typename: "User";
+    };
 
 export type OnsiteNotificationsEdgeExtraFragmentUser = {
   /**
@@ -36176,6 +36004,7 @@ export type OnsiteNotificationsEdgeFragment_OnsiteNotificationEdgeNodeActions = 
    * @format uri
    */
   url: null | string;
+  targetUser: null | OnsiteNotificationsEdgeExtraFragmentUser;
   __typename: string;
 };
 
@@ -37449,6 +37278,7 @@ export type PinChatMessage_PinChatMessageError = {
 export type PinataTrainDetails = {
   id: ID;
   deteriorationStage: UnknownValue;
+  breakRewardEmote: null | HypeTrainCalloutEmote;
   __typename: "PinataTrainDetails";
 };
 
@@ -37825,6 +37655,7 @@ export type PokemonCollectionArtCampaign = {
 
 export type Poll = {
   id: ID;
+  type: UnknownValue;
   choices: null | PollChoice;
   /**
    * ⚠️ Low confidence about: nullable
@@ -37992,6 +37823,100 @@ export type PortraitClipCropping = {
     __typename: "StackedTemplateMetadata";
   };
   __typename: "PortraitClipCropping";
+};
+
+export type PortraitClipGridClip = {
+  /**
+   * @pattern ^[0-9]+$
+   * @example ["3942697259"]
+   */
+  id: ID;
+  /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+  slug: string;
+  /** @example ["xqc makes the wrong choice", "wow"] */
+  title: string;
+  /**
+   * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0181c83-be87-4dab-ad46-15dde4d81647/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
+   * @gqlArg `width: Int [480, 86, 147, 260]`
+   * @gqlArg `height: Int [272, 45, 260, 147]`
+   */
+  thumbnailURL: string;
+  broadcaster: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+    displayName: string;
+    /**
+     * @format uri
+     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
+     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+     */
+    profileImageURL: string;
+    /**
+     * @pattern ^[0-9a-fA-F]{6}$
+     * @example ["5C16C5", "DC0D15", "F1E9A4", "FAB3FF", "FFD37A", "FFBF00", "2D2628"]
+     */
+    primaryColorHex: null | string;
+    roles: null | {
+      isPartner: boolean;
+      __typename: "UserRoles";
+    };
+    __typename: "User";
+  };
+  game: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["509672"]
+     */
+    id: ID;
+    /** @example ["irl", "cyberpunk-2077", "just-chatting", "special-events", "grand-theft-auto-v", "overwatch-2", "counter-strike"] */
+    slug: string;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
+    name: string;
+    __typename: "Game";
+  };
+  isFeatured: boolean;
+  guestStarParticipants: null | {
+    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
+    sessionIdentifier: string;
+    guests:
+      | null
+      | (null | {
+          /**
+           * @pattern ^[0-9]+$
+           * @example ["23161357"]
+           */
+          id: ID;
+          __typename: "User";
+        })[];
+    __typename: "GuestStarParticipants";
+  };
+  assets: {
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
+    id: ID;
+    /**
+     * @format float
+     * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
+     */
+    aspectRatio: number;
+    /**
+     * @format date-time
+     * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
+     */
+    createdAt: string;
+    /**
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
+     */
+    thumbnailURL: string;
+    __typename: "ClipAsset";
+  }[];
+  __typename: "Clip";
 };
 
 /** ℹ️ Not real Twitch type name */
@@ -38299,7 +38224,7 @@ export type PreviewCardClip = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -38359,7 +38284,7 @@ export type PreviewCardClip = {
   isAutoCurated: boolean;
   guestStarParticipants: null | {
     guests: null | (null | GuestStarUser)[];
-    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
     sessionIdentifier: string;
     __typename: "GuestStarParticipants";
   };
@@ -38381,7 +38306,7 @@ export type PreviewCardVideo = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /**
@@ -38474,7 +38399,7 @@ export type PreviewCardVideo = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   resourceRestriction: null | ResourceRestriction;
@@ -39254,6 +39179,77 @@ export type ProductPurchaseErrorCode =
 
 /** ℹ️ Not real Twitch type name */
 export type ProductType = "NONE";
+
+export type ProfileSetupPartnerInviteFields = {
+  id: ID;
+  /** ⚠️ Low confidence about: nullable */
+  isAccepted: null | boolean;
+  /** @aliasFor steps */
+  allSteps: null | ProfileSetupPartnerInviteFields_Steps | ProfileSetupPartnerInviteFields_Steps[];
+  /** @aliasFor steps */
+  onboardingSteps:
+    | null
+    | ProfileSetupPartnerInviteFields_Steps
+    | ProfileSetupPartnerInviteFields_Steps[];
+  addressMatchValidation:
+    | null
+    | ProfileSetupPartnerInviteFields_AddressMatchValidation
+    | ProfileSetupPartnerInviteFields_AddressMatchValidation[];
+  __typename: "PayoutInvite";
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ProfileSetupPartnerInviteFields_AddressMatchValidation = {
+  status: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ProfileSetupPartnerInviteFields_Steps = {
+  type: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ProfileSetupSocialProfiles_AccountConnectionSetInstagram = {
+  username: UnknownValue;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uri
+   */
+  profileImageURL: null | string;
+  /** ⚠️ Low confidence about: nullable */
+  description: null | string;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ProfileSetupSocialProfiles_Snapchat = {
+  username: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ProfileSetupSocialProfiles_TikTok = {
+  username: UnknownValue;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uri
+   */
+  profileImageURL: null | string;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type ProfileSetupUpdateCrossPostReminder_UpdateCreatorCoachSettings = {
+  error: UnknownValue;
+  settings: null | {
+    /** ⚠️ Low confidence about: nullable */
+    isCrossPostReminderEnabled: null | boolean;
+    __typename: "CreatorCoachSettings";
+  };
+  __typename: string;
+};
 
 export type ProfileUser = {
   /**
@@ -40556,7 +40552,7 @@ export type RecommendedPostplayClip = {
    * @gqlArg `height: Int [272, 45, 260, 147]`
    */
   thumbnailURL: string;
-  /** @example ["EN", "ES", "RU"] */
+  /** @example ["EN", "ES", "ZH_HK", "RU"] */
   language: ClipLanguage;
   /**
    * @format uint32
@@ -42087,7 +42083,7 @@ export type RewardCampaign = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -42589,7 +42585,7 @@ export type ScheduleFragment = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -42694,7 +42690,7 @@ export type SearchCategoriesEdgeFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** ⚠️ Low confidence about: nullable */
@@ -42870,7 +42866,7 @@ export type SearchForFeaturedVideoFragment = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -42928,14 +42924,14 @@ export type SearchForGameFragment = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @aliasFor boxArtURL
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   templateBoxArtURL: string;
   tags: TagFragment[];
@@ -43054,7 +43050,7 @@ export type SearchForUserFragment = {
   followers: {
     /**
      * @format uint32
-     * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+     * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
      */
     totalCount: null | number;
     __typename: "FollowerConnection";
@@ -43286,7 +43282,7 @@ export type SearchForVideoFragment = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   previewThumbnailProperties: {
@@ -43728,7 +43724,7 @@ export type SearchSponsorshipsCreators_SearchSponsorshipsCreatorsEdgesNode = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -43833,7 +43829,7 @@ export type SearchStreamerResult = {
   followers: {
     /**
      * @format uint32
-     * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+     * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
      */
     totalCount: null | number;
     __typename: "FollowerConnection";
@@ -44086,6 +44082,40 @@ export type SecurityPageUserSessions_UserSignedInDevicesEdgesNode = {
 export type SegmentType = "PUBLIC";
 
 /** ℹ️ Not real Twitch type name */
+export type SelectDropsRewardOption_SelectDropsRewardOption = {
+  code:
+    | null
+    | SelectDropsRewardOption_SelectDropsRewardOptionCode
+    | SelectDropsRewardOption_SelectDropsRewardOptionCode[];
+  error:
+    | null
+    | SelectDropsRewardOption_SelectDropsRewardOptionError
+    | SelectDropsRewardOption_SelectDropsRewardOptionError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type SelectDropsRewardOption_SelectDropsRewardOptionCode = {
+  /** ⚠️ Low confidence about: nullable */
+  rewardID: null | ID;
+  /** ⚠️ Low confidence about: nullable */
+  rewardCampaignID: null | ID;
+  value: UnknownValue;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format date-time
+   */
+  expiresAt: null | string;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type SelectDropsRewardOption_SelectDropsRewardOptionError = {
+  code: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type SendAnimatedChatMessage_SendAnimatedChatMessage = {
   error:
     | null
@@ -44195,6 +44225,31 @@ export type SendHighlightedChatMessage_SendHighlightedChatMessage = {
 
 /** ℹ️ Not real Twitch type name */
 export type SendHighlightedChatMessage_SendHighlightedChatMessageError = {
+  code: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type SendHostTrainHeartbeat_SendHostTrainHeartbeat = {
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uint32
+   */
+  intervalSeconds: null | number;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uint32
+   */
+  jitterSeconds: null | number;
+  error:
+    | null
+    | SendHostTrainHeartbeat_SendHostTrainHeartbeatError
+    | SendHostTrainHeartbeat_SendHostTrainHeartbeatError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type SendHostTrainHeartbeat_SendHostTrainHeartbeatError = {
   code: UnknownValue;
   __typename: string;
 };
@@ -45619,7 +45674,7 @@ export type SettingsConnectionsExtensionUnlinkUser_ExtensionLinkUserError = {
 };
 
 /** ℹ️ Not real Twitch type name */
-export type SettingsConnectionsInstagramConnection_Instagram = {
+export type SettingsConnectionsInstagramConnection_AccountConnectionSetInstagram = {
   username: UnknownValue;
   __typename: string;
 };
@@ -46038,7 +46093,7 @@ export type ShelfClip = {
    * @example [44, 26, 25, 42, 30, 59, 36, 41, 60, 29]
    */
   durationSeconds: number;
-  /** @example ["EN", "ES", "RU"] */
+  /** @example ["EN", "ES", "ZH_HK", "RU"] */
   language: ClipLanguage;
   champBadge: null | ShelfClip_ChampBadge | ShelfClip_ChampBadge[];
   isFeatured: boolean;
@@ -46046,7 +46101,7 @@ export type ShelfClip = {
   guestStarParticipants: null | {
     host: null | GuestStarUser;
     guests: null | (null | GuestStarUser)[];
-    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
     sessionIdentifier: string;
     __typename: "GuestStarParticipants";
   };
@@ -46160,7 +46215,7 @@ export type ShelfPreviewCardClip = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -46220,7 +46275,7 @@ export type ShelfPreviewCardClip = {
   isAutoCurated: boolean;
   guestStarParticipants: null | {
     guests: null | (null | GuestStarUser)[];
-    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+    /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
     sessionIdentifier: string;
     __typename: "GuestStarParticipants";
   };
@@ -48356,7 +48411,7 @@ export type SponsorshipsExtrasSearchCategories_SearchCategories = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       __typename: "Game";
@@ -48789,7 +48844,7 @@ export type StoryBaseLayerDataBlockFragment =
         isCommentsEnabled: boolean;
         /**
          * @format uint32
-         * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+         * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
          */
         topLevelCommentCount: number;
         broadcastIdentifier: null | {
@@ -48848,7 +48903,7 @@ export type StoryBaseLayerDataBlockFragment =
       };
       zoomOption: UnknownValue;
       clipAsset: null | {
-        /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+        /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
         id: ID;
         __typename: "ClipAsset";
       };
@@ -49239,17 +49294,17 @@ export type StoryPreviewFragment_StoryPreviewRecap = {
 
 export type StoryPreviewsWithOrderInput = {
   /** @example ["FULL_FLATTENING", "MENTION_STICKER", "PORTRAIT_CLIP", "VIDEO", "RESHARE"] */
-  capabilities?: null | StoryFeatureCapability[];
+  capabilities: StoryFeatureCapability[];
   /**
    * @format uint32
    * @example [10]
    */
-  limit?: null | number;
+  limit: number;
   /**
    * @format int32
    * @example [0]
    */
-  offset?: null | number;
+  offset: number;
 };
 
 /** ℹ️ Not real Twitch type name */
@@ -49258,42 +49313,6 @@ export type StorySettings_StorySettings = {
   clipPermission: UnknownValue;
   resharePermission: UnknownValue;
   __typename: string;
-};
-
-export type StoryShelfPreviewFragment = {
-  /**
-   * @pattern ^[0-9]+$
-   * @example ["79294007"]
-   */
-  id: ID;
-  hasUnseenStory: boolean;
-  story: null | {
-    /**
-     * @format uuid
-     * @example ["f9afaf91-79dd-4e51-846a-a2940aefbda2"]
-     */
-    id: ID;
-    creator: {
-      /**
-       * @pattern ^[0-9]+$
-       * @example ["23161357"]
-       */
-      id: ID;
-      /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
-      login: string;
-      /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
-      displayName: string;
-      /**
-       * @format uri
-       * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-       * @gqlArg `width: Int [50, 70, 300, 28, 150]`
-       */
-      profileImageURL: string;
-      __typename: "User";
-    };
-    __typename: "Story";
-  };
-  __typename: "StoryPreview";
 };
 
 /** ℹ️ Not real Twitch type name */
@@ -49438,6 +49457,17 @@ export type Stream = {
 export type StreamChat_BanStatus = {
   /** ⚠️ Low confidence about: nullable */
   isPermanent: null | boolean;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type StreamCoachCrossPostReminderAlertTurnOff_UpdateCreatorCoachSettings = {
+  error: UnknownValue;
+  settings: null | {
+    /** ⚠️ Low confidence about: nullable */
+    isCrossPostReminderEnabled: null | boolean;
+    __typename: "CreatorCoachSettings";
+  };
   __typename: string;
 };
 
@@ -49776,7 +49806,7 @@ export type StreamOptions = {
 };
 
 /** ℹ️ Not real Twitch type name */
-export type StreamPageSignupCurrentUser_Instagram = {
+export type StreamPageSignupCurrentUser_AccountConnectionSetInstagram = {
   username: UnknownValue;
   __typename: string;
 };
@@ -49845,7 +49875,7 @@ export type StreamScheduleAssetFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
@@ -49888,7 +49918,7 @@ export type StreamSummaryClipFragment = {
    * @example [957063, 957456, 899934, 944919, 773854]
    */
   viewCount: number;
-  /** @example ["EN", "ES", "RU"] */
+  /** @example ["EN", "ES", "ZH_HK", "RU"] */
   language: ClipLanguage;
   isFeatured: boolean;
   assets: ClipAssetFragment[];
@@ -49921,7 +49951,7 @@ export type StreamSummaryClipFragment = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -49965,7 +49995,7 @@ export type StreamSummaryClipFragment = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -50495,6 +50525,10 @@ export type SubProductGiftOfferFragment = {
     endAt: null | string;
     __typename: "OfferPromotion";
   };
+  promotions:
+    | null
+    | SubProductGiftOfferFragment_OfferPromotions
+    | SubProductGiftOfferFragment_OfferPromotions[];
   quantity: {
     /**
      * @format int32
@@ -50509,6 +50543,12 @@ export type SubProductGiftOfferFragment = {
     __typename: "Range";
   };
   __typename: "Offer";
+};
+
+/** ℹ️ Not real Twitch type name */
+export type SubProductGiftOfferFragment_OfferPromotions = {
+  id: ID;
+  __typename: string;
 };
 
 export type SubProductOfferFragment = {
@@ -50957,6 +50997,21 @@ export type SubTokenOffer = {
 };
 
 /** ℹ️ Not real Twitch type name */
+export type SubmitAppFeedback_SubmitAppFeedback = {
+  error:
+    | null
+    | SubmitAppFeedback_SubmitAppFeedbackError
+    | SubmitAppFeedback_SubmitAppFeedbackError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type SubmitAppFeedback_SubmitAppFeedbackError = {
+  code: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type SubmitCopyrightClaim_SubmitCopyrightClaim = {
   /** ⚠️ Low confidence about: nullable */
   claimID: null | ID;
@@ -51035,6 +51090,8 @@ export type SubmitSponsorshipCampaignForReview_SubmitExternallyConfiguredSponsor
 export type SubmitSponsorshipCampaignForReview_SubmitExternallyConfiguredSponsorshipCampaignForReviewError =
   {
     code: UnknownValue;
+    /** ⚠️ Low confidence about: nullable */
+    message: null | string;
     __typename: string;
   };
 
@@ -51937,7 +51994,7 @@ export type SwitcherClipsCardsGamerecs_FeedItems = {
     id: ID;
     /** ⚠️ Low confidence about: nullable */
     cursor: null | Cursor;
-    node: null | FeedContentFragment | { __typename: "FeedAd" } | { __typename: "FeedStream" };
+    node: null | FeedContentFragment;
     __typename: string;
   }[];
   /**
@@ -54467,6 +54524,32 @@ export type UnassignChannelRole_UnassignChannelRoleError = {
 };
 
 /** ℹ️ Not real Twitch type name */
+export type UnassignChannelRolesByType_UnassignChannelRolesByType = {
+  targetUser: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    __typename: "User";
+  };
+  roleType: UnknownValue;
+  error:
+    | null
+    | UnassignChannelRolesByType_UnassignChannelRolesByTypeError
+    | UnassignChannelRolesByType_UnassignChannelRolesByTypeError[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type UnassignChannelRolesByType_UnassignChannelRolesByTypeError = {
+  code: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
 export type UnassignLeadMod_UnassignChannelRole = {
   /** ⚠️ Low confidence about: nullable */
   isUnassigned: null | boolean;
@@ -54844,12 +54927,6 @@ export type UnlinkAmazonConnection_UnlinkAmazonConnection = {
 };
 
 /** ℹ️ Not real Twitch type name */
-export type UnlinkInstagramConnectionStatusMutation_Instagram = {
-  username: UnknownValue;
-  __typename: string;
-};
-
-/** ℹ️ Not real Twitch type name */
 export type UnlinkInstagramConnectionStatusMutation_UnlinkInstagramConnection = {
   connections:
     | null
@@ -54862,10 +54939,17 @@ export type UnlinkInstagramConnectionStatusMutation_UnlinkInstagramConnection = 
 export type UnlinkInstagramConnectionStatusMutation_UnlinkInstagramConnectionConnections = {
   instagram:
     | null
-    | UnlinkInstagramConnectionStatusMutation_Instagram
-    | UnlinkInstagramConnectionStatusMutation_Instagram[];
+    | UnlinkInstagramConnectionStatusMutation_UnlinkInstagramConnectionConnectionsInstagram
+    | UnlinkInstagramConnectionStatusMutation_UnlinkInstagramConnectionConnectionsInstagram[];
   __typename: string;
 };
+
+/** ℹ️ Not real Twitch type name */
+export type UnlinkInstagramConnectionStatusMutation_UnlinkInstagramConnectionConnectionsInstagram =
+  {
+    username: UnknownValue;
+    __typename: string;
+  };
 
 /** ℹ️ Not real Twitch type name */
 export type UnlinkRiotConnectionMutation_Riot = {
@@ -57811,6 +57895,7 @@ export type UserClipsCriteriaSort =
   | "VIEWS_DESC";
 
 export type UserClipsInput = {
+  broadcastIDs?: null | ID[];
   broadcasterIDs?: null | (null | ID)[];
   curatorIDs?: null | (null | ID)[];
   /**
@@ -58422,7 +58507,7 @@ export type Video = {
   title: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   contentTags: null | TagFragment[];
@@ -58430,16 +58515,16 @@ export type Video = {
 };
 
 export type VideoAccessTokenClipAsset = {
-  /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+  /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
   id: ID;
   /**
    * @format float
-   * @example [1.7777777777777777, 0.5625, 0.5660377358490566, 0.5627198124267292, 1.7770833333333333]
+   * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
    */
   aspectRatio: number;
   /**
    * @format date-time
-   * @example ["2026-06-07T01:55:09.68177848Z", "2026-10-11T17:11:21.793692021Z"]
+   * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
    */
   createdAt: string;
   videoQualities: {
@@ -58956,7 +59041,7 @@ export type VideoManagerVideo = {
   viewableAt: null | string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -59073,7 +59158,7 @@ export type VideoMetadataVideo = {
   createdAt: string;
   /**
    * @format uint32
-   * @example [0, 772963, 277364, 171376, 171377, 163669]
+   * @example [0, 772963, 277364, 171376, 171378, 171377]
    */
   viewCount: number;
   /**
@@ -59113,7 +59198,7 @@ export type VideoMetadataVideo = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
@@ -59171,11 +59256,7 @@ export type VideoPlayerClipPostplayRecommendationsOverlayRecs_FeedItems = {
     id: ID;
     /** ⚠️ Low confidence about: nullable */
     cursor: null | Cursor;
-    node:
-      | null
-      | FeedContentFragmentPostPlay
-      | { __typename: "FeedAd" }
-      | { __typename: "FeedStream" };
+    node: null | FeedContentFragmentPostPlay;
     __typename: string;
   }[];
   /**
@@ -59265,7 +59346,7 @@ export type VideoPlayerGameChangeDetails = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -60231,6 +60312,132 @@ export type VisitStreamManagerInput = {
   channelID: ID;
 };
 
+export type VodStreamActivityClip = {
+  /**
+   * @pattern ^[0-9]+$
+   * @example ["3942697259"]
+   */
+  id: ID;
+  /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+  slug: string;
+  /** @example ["xqc makes the wrong choice", "wow"] */
+  title: string;
+  /**
+   * @format uint32
+   * @example [44, 26, 25, 42, 30, 59, 36, 41, 60, 29]
+   */
+  durationSeconds: number;
+  /**
+   * @format uint32
+   * @example [2694, 7644, 7897, 11412, 12062]
+   */
+  videoOffsetSeconds: null | number;
+  /**
+   * @format uint32
+   * @example [957063, 957456, 899934, 944919, 773854]
+   */
+  viewCount: number;
+  /**
+   * @format date-time
+   * @example ["2020-12-09T19:18:10Z", "2021-04-04T21:34:33Z"]
+   */
+  createdAt: string;
+  isAutoCurated: boolean;
+  isFeatured: boolean;
+  /**
+   * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0181c83-be87-4dab-ad46-15dde4d81647/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
+   * @gqlArg `width: Int [480, 86, 147, 260]`
+   * @gqlArg `height: Int [272, 45, 260, 147]`
+   */
+  thumbnailURL: string;
+  assets: {
+    /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
+    id: ID;
+    /**
+     * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+     * @gqlArg `height: Int [272, 480, 1080, 147]`
+     */
+    thumbnailURL: string;
+    /**
+     * @format float
+     * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
+     */
+    aspectRatio: number;
+    __typename: "ClipAsset";
+  }[];
+  curator: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+    displayName: string;
+    __typename: "User";
+  };
+  video: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["2323270866"]
+     */
+    id: ID;
+    __typename: "Video";
+  };
+  __typename: "Clip";
+};
+
+/** ℹ️ Not real Twitch type name */
+export type VodStreamActivityClips_VideoClips = {
+  edges: {
+    node: null | VodStreamActivityClip;
+    __typename: "ClipEdge";
+  }[];
+  pageInfo: null | {
+    hasNextPage: boolean;
+    __typename: "PageInfo";
+  };
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type VodStreamActivityTimeseries_ChatMessages = {
+  timestamp: UnknownValue;
+  value: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type VodStreamActivityTimeseries_NewSubscriptions = {
+  timestamp: UnknownValue;
+  value: UnknownValue;
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type VodStreamActivityVideo_Bookmarks = {
+  edges: {
+    node:
+      | null
+      | VodStreamActivityVideo_VideoBookmarkEdgeNode
+      | VodStreamActivityVideo_VideoBookmarkEdgeNode[];
+    __typename: "VideoBookmarkEdge";
+  }[];
+  __typename: string;
+};
+
+/** ℹ️ Not real Twitch type name */
+export type VodStreamActivityVideo_VideoBookmarkEdgeNode = {
+  id: ID;
+  /**
+   * ⚠️ Low confidence about: nullable
+   * @format uint32
+   */
+  positionSeconds: null | number;
+  /** ⚠️ Low confidence about: nullable */
+  description: null | string;
+  __typename: string;
+};
+
 export type WalletType = "GIFT_CARD";
 
 /** ℹ️ Not real Twitch type name */
@@ -60633,7 +60840,7 @@ export type YourCommunityGameFragment = {
   /**
    * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
    * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
    */
   boxArtURL: string;
   /**
@@ -60665,7 +60872,7 @@ export type YourCommunityUserFragment = {
   followers: {
     /**
      * @format uint32
-     * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+     * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
      */
     totalCount: null | number;
     __typename: "FollowerConnection";
@@ -61675,6 +61882,7 @@ export type ActiveModsCtxData = {
          * @example ["2022-02-15T16:27:48Z", "2026-07-20T01:20:05.492192005Z"]
          */
         grantedAt: string;
+        type: UnknownValue;
         node: {
           /**
            * @pattern ^[0-9]+$
@@ -61748,9 +61956,9 @@ export type ActivityFeedClipData = {
      */
     url: string;
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
-      /** @example ["CREATED", "FAILED"] */
+      /** @example ["CREATED", "FAILED", "CREATING"] */
       creationState: CreationState;
       __typename: "ClipAsset";
     }[];
@@ -62585,6 +62793,28 @@ export type AffiliateReengagementQueryResponse = QueryResponse<
   "AffiliateReengagementQuery"
 >;
 
+export type AgencyTalentVariables = { channelLogin: string };
+
+export type AgencyTalentData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    payout: {
+      id: ID;
+      /** ⚠️ Low confidence about: nullable */
+      isAgency: null | boolean;
+      agency: null | AgencyTalent_Agency | AgencyTalent_Agency[];
+      __typename: "Payout";
+    };
+    __typename: "User";
+  };
+};
+
+export type AgencyTalentResponse = QueryResponse<AgencyTalentData, "AgencyTalent">;
+
 export type AggregateReactionsBreakdownByContentKeysVariables = {
   contentKeys: ReactionsContentKey[];
 };
@@ -63114,7 +63344,7 @@ export type AnnualRecapCategory2024Data = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -63144,7 +63374,7 @@ export type AnnualRecapCategoryBoxArt2024Data = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -63175,16 +63405,16 @@ export type AnnualRecapClip2024Data = {
      */
     url: string;
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /**
-       * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-       * @gqlArg `height: Int [272, 480, 147]`
+       * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+       * @gqlArg `height: Int [272, 480, 1080, 147]`
        */
       thumbnailURL: string;
       /**
        * @format date-time
-       * @example ["2026-06-07T01:55:09.68177848Z", "2026-10-11T17:11:21.793692021Z"]
+       * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
        */
       createdAt: string;
       __typename: "ClipAsset";
@@ -63267,16 +63497,16 @@ export type AnnualRecapRegionClipData = {
      */
     url: string;
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /**
-       * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-       * @gqlArg `height: Int [272, 480, 147]`
+       * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+       * @gqlArg `height: Int [272, 480, 1080, 147]`
        */
       thumbnailURL: string;
       /**
        * @format date-time
-       * @example ["2026-06-07T01:55:09.68177848Z", "2026-10-11T17:11:21.793692021Z"]
+       * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
        */
       createdAt: string;
       __typename: "ClipAsset";
@@ -65046,7 +65276,7 @@ export type BroadcastFollowSubCountsData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -65708,7 +65938,7 @@ export type CategoryDetailsData = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     /**
@@ -66213,6 +66443,7 @@ export type ChannelAnalyticsChatMessagesTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsChatMessagesTimeseriesStatsData = {
@@ -66250,6 +66481,7 @@ export type ChannelAnalyticsChattersTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsChattersTimeseriesStatsData = {
@@ -66296,6 +66528,7 @@ export type ChannelAnalyticsClipsCreatedTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsClipsCreatedTimeseriesStatsData = {
@@ -66333,6 +66566,7 @@ export type ChannelAnalyticsClipViewsTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsClipViewsTimeseriesStatsData = {
@@ -66378,6 +66612,7 @@ export type ChannelAnalyticsCreatorMetricsVariables = {
   endAt: string;
   /** @format int32 */
   numberOfIntervals: number;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsCreatorMetricsData = {
@@ -66410,6 +66645,7 @@ export type ChannelAnalyticsCSVExporterVariables = {
   endAt: string;
   granularity?: null | Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsCSVExporterData = {
@@ -66573,6 +66809,7 @@ export type ChannelAnalyticsFollowsTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsFollowsTimeseriesStatsData = {
@@ -66690,6 +66927,7 @@ export type ChannelAnalyticsLiveViewsTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsLiveViewsTimeseriesStatsData = {
@@ -66912,6 +67150,7 @@ export type ChannelAnalyticsPromotionClickTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsPromotionClickTimeseriesStatsData = {
@@ -66949,6 +67188,7 @@ export type ChannelAnalyticsPromotionDisplayTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsPromotionDisplayTimeseriesStatsData = {
@@ -67106,6 +67346,7 @@ export type ChannelAnalyticsUniqueViewersTimeseriesStatsVariables = {
   endAt: string;
   granularity: Granularity;
   timeZone: string;
+  altView?: null | boolean;
 };
 
 export type ChannelAnalyticsUniqueViewersTimeseriesStatsData = {
@@ -67292,7 +67533,7 @@ export type ChannelAvatarData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -67353,7 +67594,7 @@ export type ChannelClipCoreData = {
     isAutoCurated: boolean;
     guestStarParticipants: null | {
       guests: null | (null | GuestStarUser)[];
-      /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+      /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
       sessionIdentifier: string;
       __typename: "GuestStarParticipants";
     };
@@ -67861,7 +68102,7 @@ export type ChannelPageChannelInfoBarUserData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -67909,7 +68150,7 @@ export type ChannelPageChannelInfoBarUserData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -68791,7 +69032,7 @@ export type ChannelRootAboutPanelData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -70111,12 +70352,12 @@ export type ChatClipData = {
     durationSeconds: number;
     /**
      * @format uint32
-     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
      */
     topLevelCommentCount: number;
     isCommentsEnabled: boolean;
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /** @example ["SOURCE", "RECOMPOSED"] */
       type: ClipAssetType;
@@ -70630,6 +70871,7 @@ export type ChatMessagesTimeseriesStatsStreamSummaryVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type ChatMessagesTimeseriesStatsStreamSummaryData = {
@@ -71379,6 +71621,7 @@ export type ChattersTimeseriesStatsStreamSummaryVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type ChattersTimeseriesStatsStreamSummaryData = {
@@ -72643,7 +72886,7 @@ export type ClipCommentsData = {
     isCommentsEnabled: boolean;
     /**
      * @format uint32
-     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
      */
     topLevelCommentCount: number;
     broadcaster: null | {
@@ -72736,6 +72979,217 @@ export type ClipCreatorRecapStatusesResponse = QueryResponse<
   "ClipCreatorRecapStatuses"
 >;
 
+export type ClipFeedCategoryClipsVariables = {
+  categorySlug: string;
+  /** @format int32 */
+  limit?: null | number;
+  cursor?: null | Cursor;
+  criteria?: null | GameClipsInput;
+};
+
+export type ClipFeedCategoryClipsData = {
+  game: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["509672"]
+     */
+    id: ID;
+    clips: null | {
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      edges: {
+        cursor: null | Cursor;
+        node: null | (ClipFeedClip & { __typename: "Clip" });
+        __typename: "ClipEdge";
+      }[];
+      __typename: "ClipConnection";
+    };
+    __typename: "Game";
+  };
+};
+
+export type ClipFeedCategoryClipsResponse = QueryResponse<
+  ClipFeedCategoryClipsData,
+  "ClipFeedCategoryClips"
+>;
+
+export type ClipFeedChannelClipsVariables = {
+  login: string;
+  /** @format int32 */
+  limit?: null | number;
+  cursor?: null | Cursor;
+  criteria?: null | UserClipsInput;
+};
+
+export type ClipFeedChannelClipsData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    clips: null | {
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      edges: {
+        cursor: null | Cursor;
+        node: null | (ClipFeedClip & { __typename: "Clip" });
+        __typename: "ClipEdge";
+      }[];
+      __typename: "ClipConnection";
+    };
+    __typename: "User";
+  };
+};
+
+export type ClipFeedChannelClipsResponse = QueryResponse<
+  ClipFeedChannelClipsData,
+  "ClipFeedChannelClips"
+>;
+
+export type ClipFeedChatReplayVariables = { channelID: ID };
+
+export type ClipFeedChatReplayData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    broadcastBadges: Badge[];
+    __typename: "User";
+  };
+};
+
+export type ClipFeedChatReplayResponse = QueryResponse<
+  ClipFeedChatReplayData,
+  "ClipFeedChatReplay"
+>;
+
+export type ClipFeedEditDetailsVariables = { slug: ID };
+
+export type ClipFeedEditDetailsData = { clip: null | ContentClipsManagerClip };
+
+export type ClipFeedEditDetailsResponse = QueryResponse<
+  ClipFeedEditDetailsData,
+  "ClipFeedEditDetails"
+>;
+
+export type ClipFeedLandedClipVariables = { slug: ID };
+
+export type ClipFeedLandedClipData = {
+  clip:
+    | null
+    | (ClipFeedClip & {
+        /**
+         * @format date-time
+         * @example ["2020-12-09T19:18:10Z", "2021-04-04T21:34:33Z"]
+         */
+        createdAt: string;
+        __typename: "Clip";
+      });
+};
+
+export type ClipFeedLandedClipResponse = QueryResponse<
+  ClipFeedLandedClipData,
+  "ClipFeedLandedClip"
+>;
+
+export type ClipFeedRecommendationsVariables = { input: FeedItemsInput };
+
+export type ClipFeedRecommendationsData = {
+  feedItems: null | ClipFeedRecommendations_FeedItems | ClipFeedRecommendations_FeedItems[];
+};
+
+export type ClipFeedRecommendationsResponse = QueryResponse<
+  ClipFeedRecommendationsData,
+  "ClipFeedRecommendations"
+>;
+
+export type ClipFeedShareDetailsVariables = { slug: ID };
+
+export type ClipFeedShareDetailsData = {
+  clip: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["3942697259"]
+     */
+    id: ID;
+    /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+    slug: string;
+    /**
+     * @format date-time
+     * @example ["2020-12-09T19:18:10Z", "2021-04-04T21:34:33Z"]
+     */
+    createdAt: string;
+    assets: {
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
+      id: ID;
+      /**
+       * @format float
+       * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
+       */
+      aspectRatio: number;
+      /**
+       * @format date-time
+       * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
+       */
+      createdAt: string;
+      /** @example ["CREATED", "FAILED", "CREATING"] */
+      creationState: CreationState;
+      downloadQualities: {
+        /** @example ["-1", "1080", "720", "480", "360", "900", "1170", "608"] */
+        quality: string;
+        /** @example ["", "https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/1080/index.mp4", "https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/720/index.mp4"] */
+        sourceURL: string;
+        __typename: "ClipVideoQuality";
+      }[];
+      __typename: "ClipAsset";
+    }[];
+    playbackAccessToken: {
+      /** @example ["deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"] */
+      signature: string;
+      /** @example ["{\"authorization\":{\"forbidden\":false,\"reason\":\"\"},\"clip_uri\":\"https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/360/index.mp4\",\"clip_slug\":\"DeliciousDelightfulPicklesWOOP\",\"device_id\":null,\"expires\":1792252612,\"user_id\":\"\",\"version\":3}"] */
+      value: string;
+      __typename: "PlaybackAccessToken";
+    };
+    __typename: "Clip";
+  };
+};
+
+export type ClipFeedShareDetailsResponse = QueryResponse<
+  ClipFeedShareDetailsData,
+  "ClipFeedShareDetails"
+>;
+
+export type ClipFeedSuggestionsVariables = { slug: ID };
+
+export type ClipFeedSuggestionsData = {
+  clip: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["3942697259"]
+     */
+    id: ID;
+    relatedClips: null | {
+      broadcaster: null | (ClipFeedClip & { __typename: "Clip" });
+      game: null | (ClipFeedClip & { __typename: "Clip" });
+      top: null | (ClipFeedClip & { __typename: "Clip" });
+      __typename: "ClipRelatedClips";
+    };
+    __typename: "Clip";
+  };
+};
+
+export type ClipFeedSuggestionsResponse = QueryResponse<
+  ClipFeedSuggestionsData,
+  "ClipFeedSuggestions"
+>;
+
 export type ClipMetadataVariables = { clipSlug: ID };
 
 export type ClipMetadataData = {
@@ -72766,7 +73220,7 @@ export type ClipMetadataData = {
     id: ID;
     guestStarParticipants: null | {
       guests: null | (null | GuestStarUser)[];
-      /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR", "35cwby7kRuiegmBTvrmSGvhDqrq"] */
+      /** @example ["", "3CEyMILAYQr4KUGLBuhHP8asnMl", "32HA4PL6HGtf4FWDX3Cbod00Idh", "3DeMaAqtXekrwIBpoceXQs37eLH", "2zt9iFeTrg9NYlEqDpS08hN1ceK", "39Lj1oDmGYYwwP9ngo1IYOoheld", "3DagLgmipaavhol4IwR6Guj2bXp", "36l4VxQ8rIvWizU3zAYBN5nSYaR"] */
       sessionIdentifier: string;
       __typename: "GuestStarParticipants";
     };
@@ -72980,7 +73434,27 @@ export type ClipsCardsGameData = {
       };
       edges: {
         cursor: null | Cursor;
-        node: null | PreviewCardClip;
+        node:
+          | null
+          | (PreviewCardClip &
+              PortraitClipGridClip & {
+                broadcaster: null | {
+                  /**
+                   * @pattern ^[0-9]+$
+                   * @example ["23161357"]
+                   */
+                  id: ID;
+                  stream: null | {
+                    /**
+                     * @pattern ^[0-9]+$
+                     * @example ["316180784725"]
+                     */
+                    id: ID;
+                    __typename: "Stream";
+                  };
+                  __typename: "User";
+                };
+              });
         __typename: "ClipEdge";
       }[];
       __typename: "ClipConnection";
@@ -73013,7 +73487,17 @@ export type ClipsCardsUserData = {
       };
       edges: {
         cursor: null | Cursor;
-        node: null | (Clip & ClipCommentsExposure);
+        node:
+          | null
+          | (Clip &
+              ClipCommentsExposure &
+              PortraitClipGridClip & {
+                previewThumbnailProperties: {
+                  /** @example ["BLUR_NOT_REQUIRED", "BLUR_REASON_TYPE_SEXUAL_THEMES"] */
+                  blurReason: BlurReason;
+                  __typename: "PreviewThumbnailProperties";
+                };
+              });
         __typename: "ClipEdge";
       }[];
       __typename: "ClipConnection";
@@ -73064,16 +73548,16 @@ export type ClipsChatCardClipData = {
       __typename: "User";
     };
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /**
-       * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55f1a604-d371-497f-b360-50eb536a0527/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2a9a8981-8b21-4c99-8418-6713e95ff16b/landscape/thumb/thumb-0000000000-1920x1080.jpg"]
-       * @gqlArg `height: Int [272, 480, 147]`
+       * @example ["", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/landscape/thumb/thumb-0000000000-1920x1080.jpg", "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11475820-a955-419c-b1a4-ae2dbfa63920/portrait/thumb/thumb-0000000000-608x1080.jpg"]
+       * @gqlArg `height: Int [272, 480, 1080, 147]`
        */
       thumbnailURL: string;
       /**
        * @format float
-       * @example [1.7777777777777777, 0.5625, 0.5660377358490566, 0.5627198124267292, 1.7770833333333333]
+       * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
        */
       aspectRatio: number;
       /** @example ["SOURCE", "RECOMPOSED"] */
@@ -73094,6 +73578,7 @@ export type ClipsCreatedTimeseriesStatsStreamSummaryVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type ClipsCreatedTimeseriesStatsStreamSummaryData = {
@@ -73181,7 +73666,7 @@ export type ClipsDownloadButtonData = {
       __typename: "PlaybackAccessToken";
     };
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /** @example ["SOURCE", "RECOMPOSED"] */
       type: ClipAssetType;
@@ -73384,6 +73869,7 @@ export type ClipViewsTimeseriesStatsStreamSummaryVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type ClipViewsTimeseriesStatsStreamSummaryData = {
@@ -74121,7 +74607,7 @@ export type CommonHooksSearchUsersData = {
         followers: {
           /**
            * @format uint32
-           * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+           * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
            */
           totalCount: null | number;
           __typename: "FollowerConnection";
@@ -74252,7 +74738,7 @@ export type CommonHooksSearchVideosData = {
           title: null | string;
           /**
            * @format uint32
-           * @example [0, 772963, 277364, 171376, 171377, 163669]
+           * @example [0, 772963, 277364, 171376, 171378, 171377]
            */
           viewCount: number;
           __typename: "Video";
@@ -74885,7 +75371,7 @@ export type ContentClassificationContextData = {
     broadcaster: null | BroadcasterInfo;
     game: null | GameTrackingFields;
     contentClassificationLabels: null | ContentClassificationLabelFields[];
-    contentClassificationLabelPolicyProperties: ContentClassificationLabelPoliciesFields;
+    contentClassificationLabelPolicyProperties: null | ContentClassificationLabelPoliciesFields;
     __typename: "Clip";
   };
 };
@@ -75521,7 +76007,7 @@ export type CopyrightVideoData = {
     publishedAt: string;
     /**
      * @format uint32
-     * @example [0, 772963, 277364, 171376, 171377, 163669]
+     * @example [0, 772963, 277364, 171376, 171378, 171377]
      */
     viewCount: number;
     __typename: "Video";
@@ -75532,6 +76018,11 @@ export type CopyrightVideoResponse = QueryResponse<CopyrightVideoData, "Copyrigh
 
 export type CoreActionsCurrentUserData = {
   currentUser: null | {
+    /**
+     * @format date-time
+     * @example ["2012-12-06T17:21:38.472783Z", "2017-08-05T13:53:32.087551Z"]
+     */
+    createdAt: string;
     /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
     displayName: string;
     /**
@@ -75561,6 +76052,11 @@ export type CoreActionsCurrentUserResponse = QueryResponse<
 
 export type CoreAuthCurrentUserData = {
   currentUser: null | {
+    /**
+     * @format date-time
+     * @example ["2012-12-06T17:21:38.472783Z", "2017-08-05T13:53:32.087551Z"]
+     */
+    createdAt: string;
     /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
     displayName: string;
     /**
@@ -76905,15 +77401,10 @@ export type CreatorWalletPromoEligibilityResponse = QueryResponse<
 export type CreatorWalletRewardsProgressQueryData = {
   spendableBalance: null | {
     id: ID;
-    rewardsProgress: {
-      /**
-       * @format int32
-       * @example [0]
-       */
-      cumulativeSpendUSDCents: number;
-      grantedUSDCents: UnknownValue;
-      __typename: "SpendableBalanceRewardsProgress";
-    };
+    rewardsProgress:
+      | null
+      | CreatorWalletRewardsProgressQuery_RewardsProgress
+      | CreatorWalletRewardsProgressQuery_RewardsProgress[];
     __typename: "SpendableBalance";
   };
 };
@@ -77210,11 +77701,7 @@ export type CustomSubBenefitsQueryResponse = QueryResponse<
   "CustomSubBenefitsQuery"
 >;
 
-export type CWAwarenessQueryVariables = {
-  channelName: string;
-  includeCreatorCountry: boolean;
-  localCurrency?: null | string;
-};
+export type CWAwarenessQueryVariables = { channelName: string };
 
 export type CWAwarenessQueryData = {
   /** @aliasFor user */
@@ -77237,41 +77724,7 @@ export type CWAwarenessQueryData = {
     };
     __typename: "User";
   };
-  currentUser: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    payout: {
-      id: ID;
-      /** @directive include(if: $includeCreatorCountry) */
-      creatorCountry?: UnknownValue;
-      __typename: "Payout";
-    };
-    __typename: "User";
-  };
-  spendableBalance:
-    | null
-    | (SpendableBalance & {
-        id: ID;
-        currentBalance: {
-          /**
-           * @format int32
-           * @example [0]
-           */
-          fxRate: number;
-          __typename: "SpendableBalanceCurrentBalance";
-        };
-        rewardsProgress: {
-          /**
-           * @format int32
-           * @example [0]
-           */
-          cumulativeSpendUSDCents: number;
-          __typename: "SpendableBalanceRewardsProgress";
-        };
-      });
+  spendableBalance: null | (SpendableBalance & { id: ID });
 };
 
 export type CWAwarenessQueryResponse = QueryResponse<CWAwarenessQueryData, "CWAwarenessQuery">;
@@ -78541,7 +78994,7 @@ export type DevOnlyEngineTest1Data = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         /**
@@ -78581,7 +79034,7 @@ export type DevOnlyEngineTest2Data = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -78701,7 +79154,7 @@ export type DevOnlySuspenseQuery1Data = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         /**
@@ -80042,6 +80495,23 @@ export type DropsPrivateCalloutResponse = QueryResponse<
   "DropsPrivateCallout"
 >;
 
+export type DropsRewardOptionsVariables = {
+  campaignID: ID;
+  rewardGroupID: ID;
+};
+
+export type DropsRewardOptionsData = {
+  dropsRewardOptions:
+    | null
+    | DropsRewardOptions_DropsRewardOptions
+    | DropsRewardOptions_DropsRewardOptions[];
+};
+
+export type DropsRewardOptionsResponse = QueryResponse<
+  DropsRewardOptionsData,
+  "DropsRewardOptions"
+>;
+
 export type DropV3OrganizationGamesVariables = { orgId: ID };
 
 export type DropV3OrganizationGamesData = {
@@ -80067,13 +80537,13 @@ export type DropV3OrganizationGamesData = {
            * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
            * @aliasFor boxArtURL
            * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-           * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+           * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
            */
           boxArtURLSmall: string;
           /**
            * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
            * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-           * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+           * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
            */
           boxArtURL: string;
           dropAccountLink:
@@ -82802,7 +83272,7 @@ export type FeedInteractionHookGetClipBySlugData = {
      * @example [957063, 957456, 899934, 944919, 773854]
      */
     viewCount: number;
-    /** @example ["EN", "ES", "RU"] */
+    /** @example ["EN", "ES", "ZH_HK", "RU"] */
     language: ClipLanguage;
     /**
      * @format uint32
@@ -82978,7 +83448,7 @@ export type FFZFetchUserData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -83002,7 +83472,7 @@ export type FFZFetchUserData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -83052,7 +83522,7 @@ export type FFZGetGameData = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -83464,7 +83934,7 @@ export type FFZUserGameData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -83877,6 +84347,8 @@ export type FollowedVideosCurrentUserData = {
            * @example ["2323270866"]
            */
           id: ID;
+          /** @example ["RECORDED", "RECORDING"] */
+          status: VideoStatus;
           contentClassificationLabels: {
             /** @example ["MatureGame", "ProfanityVulgarity"] */
             id: ID;
@@ -83908,7 +84380,7 @@ export type FollowerCountData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -83973,7 +84445,7 @@ export type FollowersTileQueryData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -84047,7 +84519,7 @@ export type FollowGamesModalGamesData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -84128,7 +84600,7 @@ export type FollowingGamesCurrentUserData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         /**
@@ -84288,6 +84760,7 @@ export type FollowsTimeseriesStatsStreamSummaryVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type FollowsTimeseriesStatsStreamSummaryData = {
@@ -84374,7 +84847,7 @@ export type FollowUserData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -85117,7 +85590,7 @@ export type GetGameByNameCreatorSponsorshipsData = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -85758,7 +86231,10 @@ export type GetInstagramConnectionData = {
      */
     id: ID;
     accountConnections: {
-      instagram: null | GetInstagramConnection_Instagram | GetInstagramConnection_Instagram[];
+      instagram:
+        | null
+        | GetInstagramConnection_AccountConnectionSetInstagram
+        | GetInstagramConnection_AccountConnectionSetInstagram[];
       __typename: "AccountConnectionSet";
     };
     __typename: "User";
@@ -86314,7 +86790,7 @@ export type GetQuestCampaignWithRewardGroupsData = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       __typename: "Game";
@@ -86734,7 +87210,7 @@ export type GetSponsorshipsCreatorProfilePreviewData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -86784,7 +87260,7 @@ export type GetSponsorshipsCreatorProfileSettingsData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -86837,7 +87313,7 @@ export type GetSubscriberFollowersCountData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -87270,6 +87746,24 @@ export type GifSettingsPageChannelProductsData = {
 export type GifSettingsPageChannelProductsResponse = QueryResponse<
   GifSettingsPageChannelProductsData,
   "GifSettingsPage_ChannelProducts"
+>;
+
+export type GifSettingsPageGifCooldownVariables = { channelID: ID };
+
+export type GifSettingsPageGifCooldownData = {
+  gifPickerConfig: null | {
+    /**
+     * ⚠️ Low confidence about: nullable
+     * @format uint32
+     */
+    cooldownSeconds: null | number;
+    __typename: "GifPickerConfig";
+  };
+};
+
+export type GifSettingsPageGifCooldownResponse = QueryResponse<
+  GifSettingsPageGifCooldownData,
+  "GifSettingsPage_GifCooldown"
 >;
 
 export type GiftCardRedemptionValidationGetKeyStatusVariables = { code: string };
@@ -88600,7 +89094,7 @@ export type HighlighterPageVideoData = {
         publishedAt: string;
         /**
          * @format uint32
-         * @example [0, 772963, 277364, 171376, 171377, 163669]
+         * @example [0, 772963, 277364, 171376, 171378, 171377]
          */
         viewCount: number;
       });
@@ -89100,6 +89594,17 @@ export type HostTrainPollData = {
 
 export type HostTrainPollResponse = QueryResponse<HostTrainPollData, "HostTrainPoll">;
 
+export type HostTrainReportTrainVariables = { hostChannelID: ID };
+
+export type HostTrainReportTrainData = {
+  hostTrain: null | HostTrainReportTrain_HostTrain | HostTrainReportTrain_HostTrain[];
+};
+
+export type HostTrainReportTrainResponse = QueryResponse<
+  HostTrainReportTrainData,
+  "HostTrainReportTrain"
+>;
+
 export type HostTrainSettingsChannelVariables = { login: string };
 
 export type HostTrainSettingsChannelData = {
@@ -89138,6 +89643,62 @@ export type HostTrainStationChannelData = {
 export type HostTrainStationChannelResponse = QueryResponse<
   HostTrainStationChannelData,
   "HostTrainStationChannel"
+>;
+
+export type HostTrainStationRestrictionVariables = { channelID: ID };
+
+export type HostTrainStationRestrictionData = {
+  channel: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["26490481"]
+     */
+    id: ID;
+    restriction:
+      | null
+      | HostTrainStationRestriction_ChannelRestriction
+      | HostTrainStationRestriction_ChannelRestriction[];
+    __typename: "Channel";
+  };
+};
+
+export type HostTrainStationRestrictionResponse = QueryResponse<
+  HostTrainStationRestrictionData,
+  "HostTrainStationRestriction"
+>;
+
+export type HostTrainStationRestrictionsVariables = { channelIDs: ID[] };
+
+export type HostTrainStationRestrictionsData = {
+  hostTrainStationRestrictions:
+    | null
+    | HostTrainStationRestrictions_HostTrainStationRestrictions
+    | HostTrainStationRestrictions_HostTrainStationRestrictions[];
+};
+
+export type HostTrainStationRestrictionsResponse = QueryResponse<
+  HostTrainStationRestrictionsData,
+  "HostTrainStationRestrictions"
+>;
+
+export type HostTrainStationRestrictionsChannelVariables = { login: string };
+
+export type HostTrainStationRestrictionsChannelData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    __typename: "User";
+  };
+};
+
+export type HostTrainStationRestrictionsChannelResponse = QueryResponse<
+  HostTrainStationRestrictionsChannelData,
+  "HostTrainStationRestrictionsChannel"
 >;
 
 export type HypeTrainStreamCategoryVariables = { channelIDs: ID[] };
@@ -89321,6 +89882,24 @@ export type IndividualStoryForViewersData = {
 export type IndividualStoryForViewersResponse = QueryResponse<
   IndividualStoryForViewersData,
   "IndividualStoryForViewers"
+>;
+
+export type InsightsAltViewAvailabilityData = {
+  currentUser: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** ⚠️ Low confidence about: nullable */
+    canUseInsightsAltView: null | boolean;
+    __typename: "User";
+  };
+};
+
+export type InsightsAltViewAvailabilityResponse = QueryResponse<
+  InsightsAltViewAvailabilityData,
+  "InsightsAltViewAvailability"
 >;
 
 export type InventoryVariables = {
@@ -89645,6 +90224,44 @@ export type LeaderboardSettingsGetLeaderboardSettingsResponse = QueryResponse<
   "LeaderboardSettings_GetLeaderboardSettings"
 >;
 
+export type LeadModIDsVariables = {
+  login: string;
+  cursor?: null | Cursor;
+};
+
+export type LeadModIDsData = {
+  channel: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["26490481"]
+     */
+    id: ID;
+    /** @aliasFor usersWithRole */
+    leadMods: {
+      edges: {
+        cursor: Cursor;
+        node: null | {
+          /**
+           * @pattern ^[0-9]+$
+           * @example ["23161357"]
+           */
+          id: ID;
+          __typename: "User";
+        };
+        __typename: "UsersWithRoleEdge";
+      }[];
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      __typename: "UsersWithRoleConnection";
+    };
+    __typename: "Channel";
+  };
+};
+
+export type LeadModIDsResponse = QueryResponse<LeadModIDsData, "LeadModIDs">;
+
 export type LeftNavPayoutCategoryData = {
   currentUser: null | {
     /**
@@ -89853,6 +90470,7 @@ export type LiveViewsTimeseriesStatsStreamSummaryVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type LiveViewsTimeseriesStatsStreamSummaryData = {
@@ -90733,7 +91351,7 @@ export type ModViewStreamWidgetQueryData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         __typename: "Game";
@@ -91505,6 +92123,54 @@ export type MwebDirectoryAllQueryResponse = QueryResponse<
   "MwebDirectoryAllQuery"
 >;
 
+export type MwebDirectoryCategoryClipsVariables = {
+  slug: string;
+  /** @format int32 */
+  limit: number;
+  cursor?: null | Cursor;
+  criteria?: null | GameClipsInput;
+};
+
+export type MwebDirectoryCategoryClipsData = {
+  game: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["509672"]
+     */
+    id: ID;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
+    name: string;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+    displayName: string;
+    clips: null | {
+      edges: {
+        cursor: null | Cursor;
+        node:
+          | null
+          | (MwebClipCard & {
+              /**
+               * @pattern ^[0-9]+$
+               * @example ["3942697259"]
+               */
+              id: ID;
+            });
+        __typename: "ClipEdge";
+      }[];
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      __typename: "ClipConnection";
+    };
+    __typename: "Game";
+  };
+};
+
+export type MwebDirectoryCategoryClipsResponse = QueryResponse<
+  MwebDirectoryCategoryClipsData,
+  "MwebDirectoryCategoryClips"
+>;
+
 export type MwebDirectoryCategoryInfoQueryVariables = { categorySlug: string };
 
 export type MwebDirectoryCategoryInfoQueryData = {
@@ -91559,6 +92225,55 @@ export type MwebDirectoryCategoryQueryData = {
 export type MwebDirectoryCategoryQueryResponse = QueryResponse<
   MwebDirectoryCategoryQueryData,
   "MwebDirectoryCategoryQuery"
+>;
+
+export type MwebDirectoryCategoryVideosVariables = {
+  slug: string;
+  /** @format int32 */
+  limit: number;
+  cursor?: null | Cursor;
+  types: BroadcastType[];
+  sort?: null | VideoSort;
+};
+
+export type MwebDirectoryCategoryVideosData = {
+  game: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["509672"]
+     */
+    id: ID;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "League of Legends", "You Know The Drill", "RuneScape: Dragonwilds"] */
+    name: string;
+    /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+    displayName: string;
+    videos: {
+      edges: {
+        cursor: null | Cursor;
+        node:
+          | null
+          | (MwebVideoCard & {
+              /**
+               * @pattern ^[0-9]+$
+               * @example ["2323270866"]
+               */
+              id: ID;
+            });
+        __typename: "VideoEdge";
+      }[];
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      __typename: "VideoConnection";
+    };
+    __typename: "Game";
+  };
+};
+
+export type MwebDirectoryCategoryVideosResponse = QueryResponse<
+  MwebDirectoryCategoryVideosData,
+  "MwebDirectoryCategoryVideos"
 >;
 
 export type MwebDirectoryCollectionQueryVariables = {
@@ -91662,52 +92377,6 @@ export type MWebExpiredSubscriptionsQueryData = {
 export type MWebExpiredSubscriptionsQueryResponse = QueryResponse<
   MWebExpiredSubscriptionsQueryData,
   "MWebExpiredSubscriptionsQuery"
->;
-
-export type MwebFeedStreamEndedOverlayVariables = { login: string };
-
-export type MwebFeedStreamEndedOverlayData = {
-  user: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /**
-     * @format uri
-     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/00f23655-a8b0-4d87-8053-d407892bda4d-channel_offline_image-1920x1080.png"]
-     */
-    offlineImageURL: string;
-    /** @aliasFor videos */
-    latestArchive: null | {
-      edges: {
-        node: null | {
-          /**
-           * @pattern ^[0-9]+$
-           * @example ["2323270866"]
-           */
-          id: ID;
-          broadcastIdentifier: {
-            /**
-             * @pattern ^[0-9]+$
-             * @example ["319108158181"]
-             */
-            id: ID;
-            __typename: "BroadcastIdOnly";
-          };
-          __typename: "Video";
-        };
-        __typename: "VideoEdge";
-      }[];
-      __typename: "VideoConnection";
-    };
-    __typename: "User";
-  };
-};
-
-export type MwebFeedStreamEndedOverlayResponse = QueryResponse<
-  MwebFeedStreamEndedOverlayData,
-  "MwebFeedStreamEndedOverlay"
 >;
 
 export type MwebFollowedOfflineChannelsQueryVariables = {
@@ -92317,68 +92986,6 @@ export type MWebSkylineViewerSheetResponse = QueryResponse<
   "MWebSkylineViewerSheet"
 >;
 
-export type MwebSubfeedByIdQueryVariables = { input: EnumOrInput };
-
-export type MwebSubfeedByIdQueryData = {
-  subfeed: null | {
-    id: ID;
-    /** ⚠️ Low confidence about: nullable */
-    name: null | string;
-    feedLocation: UnknownValue;
-    locationAttributes:
-      | null
-      | MwebSubfeedByIdQuery_LocationAttributes
-      | MwebSubfeedByIdQuery_LocationAttributes[];
-    __typename: "Subfeed";
-  };
-};
-
-export type MwebSubfeedByIdQueryResponse = QueryResponse<
-  MwebSubfeedByIdQueryData,
-  "MwebSubfeedByIdQuery"
->;
-
-export type MwebSubfeedCategorySlugQueryVariables = { slug: string };
-
-export type MwebSubfeedCategorySlugQueryData = {
-  game: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["509672"]
-     */
-    id: ID;
-    __typename: "Game";
-  };
-};
-
-export type MwebSubfeedCategorySlugQueryResponse = QueryResponse<
-  MwebSubfeedCategorySlugQueryData,
-  "MwebSubfeedCategorySlugQuery"
->;
-
-export type MwebSubfeedCollectionSlugQueryVariables = { slug: string };
-
-export type MwebSubfeedCollectionSlugQueryData = {
-  browsableCollection: {
-    /** @example ["collection-just-chatting-irl-streams", "collection-stream-o-ween"] */
-    id: ID;
-    __typename: "BrowsableCollection";
-  };
-};
-
-export type MwebSubfeedCollectionSlugQueryResponse = QueryResponse<
-  MwebSubfeedCollectionSlugQueryData,
-  "MwebSubfeedCollectionSlugQuery"
->;
-
-export type MwebSubfeedsQueryVariables = { input: EnumOrInput };
-
-export type MwebSubfeedsQueryData = {
-  subfeeds: null | MwebSubfeedsQuery_Subfeeds | MwebSubfeedsQuery_Subfeeds[];
-};
-
-export type MwebSubfeedsQueryResponse = QueryResponse<MwebSubfeedsQueryData, "MwebSubfeedsQuery">;
-
 export type MWebTurboSubscriptionProductVariables = { platform: OfferPlatform };
 
 export type MWebTurboSubscriptionProductData = {
@@ -92405,19 +93012,45 @@ export type MWebTurboSubscriptionProductResponse = QueryResponse<
   "MWebTurboSubscriptionProduct"
 >;
 
-export type MwebVerticalFeedItemsQueryVariables = {
-  input: FeedItemsInput;
-  platform: string;
-  playerType: string;
+export type MwebVerticalDirectoryVariables = {
+  id: ID;
+  recommendationsContext: RecommendationsContext;
+  /** @format int32 */
+  contentMin: number;
+  /** @format int32 */
+  contentMax: number;
 };
 
-export type MwebVerticalFeedItemsQueryData = {
-  feedItems: null | MwebVerticalFeedItemsQuery_FeedItems | MwebVerticalFeedItemsQuery_FeedItems[];
+export type MwebVerticalDirectoryData = {
+  verticalDirectory: {
+    /**
+     * @format uuid
+     * @example ["ce911a20-0d48-452b-87a5-5fcfbcf8c60b"]
+     */
+    id: ID;
+    title: {
+      /** @example ["Live on Twitch", "Recommended categories"] */
+      fallbackLocalizedTitle: string;
+      __typename: "ShelfTitle";
+    };
+    subtitle: {
+      /** @example ["Live on Twitch", "Recommended categories"] */
+      fallbackLocalizedTitle: string;
+      __typename: "ShelfTitle";
+    };
+    shelfGroups: {
+      /** @example ["Verticalce911a20-0d48-452b-87a5-5fcfbcf8c60b", "Vertical5d1cfc4d-4679-410b-83ce-36b284bef4a1"] */
+      id: ID;
+      shelves: MwebVerticalShelf[];
+      __typename: "VerticalShelfGroup";
+    }[];
+    __typename: "VerticalDirectory";
+  };
 };
 
-export type MwebVerticalFeedItemsQueryResponse = QueryResponse<
-  MwebVerticalFeedItemsQueryData,
-  "MwebVerticalFeedItemsQuery"
+export type MwebVerticalDirectoryResponse = QueryResponse<
+  MwebVerticalDirectoryData,
+  "MwebVerticalDirectory"
 >;
 
 export type MwebVideoPlayerViewCountVariables = { login: string };
@@ -92732,7 +93365,7 @@ export type NewAllCampaignsCampaignDetailsData = {
       /**
        * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
        * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
        */
       boxArtURL: string;
       __typename: "Game";
@@ -92745,6 +93378,8 @@ export type NewAllCampaignsCampaignDetailsData = {
       id: ID;
       /** @example ["Weapon kit", "Shadow Sleeve", "Beacon", "Medical kit", "Small weapon kit", "Dog tag", "Large safe container"] */
       name: string;
+      track: UnknownValue;
+      lane: UnknownValue;
       progressCriteria: {
         categories: {
           /**
@@ -92752,6 +93387,8 @@ export type NewAllCampaignsCampaignDetailsData = {
            * @example ["509672"]
            */
           id: ID;
+          /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+          displayName: string;
           __typename: "Game";
         }[];
         /** @example ["WATCH", "SUB"] */
@@ -92855,7 +93492,7 @@ export type NewAllCampaignsPageData = {
           /**
            * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
            * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-           * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+           * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
            */
           boxArtURL: string;
           __typename: "Game";
@@ -92873,8 +93510,12 @@ export type NewAllCampaignsPageData = {
                * @example ["509672"]
                */
               id: ID;
+              /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+              displayName: string;
               __typename: "Game";
             }[];
+            /** @example ["WATCH", "SUB"] */
+            requirementType: RequirementType;
             __typename: "DropsProgressCriteria";
           };
           rewards: {
@@ -92890,6 +93531,8 @@ export type NewAllCampaignsPageData = {
              * @example ["https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7c9311b4-d6f5-4c09-be75-a4efb26e1a07.png", "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a98046f1-49ab-414a-997f-7c8414c24491.png"]
              */
             thumbnailURL: string;
+            /** @example ["DIRECT_ENTITLEMENT", "POOL", "CODE", "BADGE"] */
+            distributionType: DistributionType;
             __typename: "DropsReward";
           }[];
           __typename: "DropsRewardGroup";
@@ -92997,6 +93640,7 @@ export type NewVsReturningTimeSeriesVariables = {
   endAt: string;
   timeZone: string;
   granularity?: null | Granularity;
+  altView?: null | boolean;
 };
 
 export type NewVsReturningTimeSeriesData = {
@@ -94112,6 +94756,17 @@ export type OnsiteNotificationsSummaryData = {
 export type OnsiteNotificationsSummaryResponse = QueryResponse<
   OnsiteNotificationsSummaryData,
   "OnsiteNotifications_Summary"
+>;
+
+export type OnsiteNotificationsTargetUserVariables = { id: ID };
+
+export type OnsiteNotificationsTargetUserData = {
+  user: null | OnsiteNotificationsEdgeExtraFragmentUser;
+};
+
+export type OnsiteNotificationsTargetUserResponse = QueryResponse<
+  OnsiteNotificationsTargetUserData,
+  "OnsiteNotifications_TargetUser"
 >;
 
 export type OpenCallingCallerInfoVariables = { channelLogin: string };
@@ -95485,7 +96140,7 @@ export type PlayerTrackingContextQueryData = {
     isCommentsEnabled: boolean;
     /**
      * @format uint32
-     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 15, 19]
+     * @example [0, 21, 14, 4, 2, 3, 1, 29, 6, 16, 5]
      */
     topLevelCommentCount: number;
     broadcaster: null | PlayerTrackingBroadcaster;
@@ -96459,6 +97114,130 @@ export type ProfileImageSettingResponse = QueryResponse<
   "ProfileImageSetting"
 >;
 
+export type ProfileSetupPartnerInviteData = {
+  currentUser: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    roles: null | {
+      isAffiliate: boolean;
+      isMonetized: boolean;
+      isExtensionsDeveloper: boolean;
+      isPartner: boolean;
+      __typename: "UserRoles";
+    };
+    payoutInvite: null | {
+      id: ID;
+      category: UnknownValue;
+      __typename: "PayoutInvite";
+    };
+    onboardingInvitations: {
+      payout: null | ProfileSetupPartnerInviteFields;
+      upgrade: null | ProfileSetupPartnerInviteFields;
+      __typename: "OnboardingInvitations";
+    };
+    __typename: "User";
+  };
+};
+
+export type ProfileSetupPartnerInviteResponse = QueryResponse<
+  ProfileSetupPartnerInviteData,
+  "ProfileSetupPartnerInvite"
+>;
+
+export type ProfileSetupProfileStepVariables = { channelID: ID };
+
+export type ProfileSetupProfileStepData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+    displayName: string;
+    /**
+     * @format uri
+     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
+     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+     */
+    profileImageURL: string;
+    followers: {
+      /**
+       * @format uint32
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
+       */
+      totalCount: null | number;
+      __typename: "FollowerConnection";
+    };
+    __typename: "User";
+  };
+};
+
+export type ProfileSetupProfileStepResponse = QueryResponse<
+  ProfileSetupProfileStepData,
+  "ProfileSetupProfileStep"
+>;
+
+export type ProfileSetupRemindMeVariables = { channelID: ID };
+
+export type ProfileSetupRemindMeData = {
+  creatorCoachSettings: {
+    /** ⚠️ Low confidence about: nullable */
+    isCrossPostReminderEnabled: null | boolean;
+    __typename: "CreatorCoachSettings";
+  };
+};
+
+export type ProfileSetupRemindMeResponse = QueryResponse<
+  ProfileSetupRemindMeData,
+  "ProfileSetupRemindMe"
+>;
+
+export type ProfileSetupSocialProfilesData = {
+  currentUser: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    accountConnections: {
+      youtube: {
+        /**
+         * @format uri
+         * @example ["https://www.youtube.com/channel/UCJdLmyL9ch3xfRenlpY9Zbg"]
+         */
+        channelURL: string;
+        /**
+         * ⚠️ Low confidence about: nullable
+         * @format uri
+         */
+        profileImageURL: null | string;
+        /** ⚠️ Low confidence about: nullable */
+        description: null | string;
+        __typename: "UserYoutubeConnectionLink";
+      };
+      instagram:
+        | null
+        | ProfileSetupSocialProfiles_AccountConnectionSetInstagram
+        | ProfileSetupSocialProfiles_AccountConnectionSetInstagram[];
+      tikTok: null | ProfileSetupSocialProfiles_TikTok | ProfileSetupSocialProfiles_TikTok[];
+      snapchat: null | ProfileSetupSocialProfiles_Snapchat | ProfileSetupSocialProfiles_Snapchat[];
+      __typename: "AccountConnectionSet";
+    };
+    __typename: "User";
+  };
+};
+
+export type ProfileSetupSocialProfilesResponse = QueryResponse<
+  ProfileSetupSocialProfilesData,
+  "ProfileSetupSocialProfiles"
+>;
+
 export type ProgressionTrackSelectionsVariables = { tracks: ID[] };
 
 export type ProgressionTrackSelectionsData = {
@@ -96682,7 +97461,7 @@ export type QuickActionManageGoalsData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -96975,7 +97754,7 @@ export type QuickActionsMomentClipDownloadData = {
       __typename: "PlaybackAccessToken";
     };
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /** @example ["SOURCE", "RECOMPOSED"] */
       type: ClipAssetType;
@@ -97317,16 +98096,16 @@ export type RecapClipPlaybackData = {
       __typename: "PlaybackAccessToken";
     };
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /**
        * @format float
-       * @example [1.7777777777777777, 0.5625, 0.5660377358490566, 0.5627198124267292, 1.7770833333333333]
+       * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
        */
       aspectRatio: number;
       /**
        * @format date-time
-       * @example ["2026-06-07T01:55:09.68177848Z", "2026-10-11T17:11:21.793692021Z"]
+       * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
        */
       createdAt: string;
       videoQualities: {
@@ -97364,19 +98143,19 @@ export type RecapClipProcessingStateData = {
      */
     id: ID;
     assets: {
-      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "c8e52370-1429-4023-9ce8-9d016939e3c2/LANDSCAPE"] */
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
       id: ID;
       /**
        * @format float
-       * @example [1.7777777777777777, 0.5625, 0.5660377358490566, 0.5627198124267292, 1.7770833333333333]
+       * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
        */
       aspectRatio: number;
       /**
        * @format date-time
-       * @example ["2026-06-07T01:55:09.68177848Z", "2026-10-11T17:11:21.793692021Z"]
+       * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
        */
       createdAt: string;
-      /** @example ["CREATED", "FAILED"] */
+      /** @example ["CREATED", "FAILED", "CREATING"] */
       creationState: CreationState;
       videoQualities: {
         /** @example ["", "avc1.64002A,mp4a.40.2", "hvc1.1.6.L123.90", "hvc1.1.6.L120.90", "hvc1.1.6.L90.90", "hvc1.1.6.L63.90", "hvc1.1.6.L150.90", "avc1.640028,mp4a.40.2"] */
@@ -98689,7 +99468,7 @@ export type ScheduleEditorData = {
             /**
              * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
              * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-             * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+             * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
              */
             boxArtURL: string;
             /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -98917,7 +99696,7 @@ export type SearchSearchGameResultCardGameData = {
     /**
      * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
      * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+     * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
      */
     boxArtURL: string;
     __typename: "Game";
@@ -99102,61 +99881,6 @@ export type SelfModStatusData = {
 };
 
 export type SelfModStatusResponse = QueryResponse<SelfModStatusData, "SelfModStatus">;
-
-export type SelfStoryShelfPreviewVariables = { channelID: ID };
-
-export type SelfStoryShelfPreviewData = {
-  storyPreviewForChannel: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["79294007"]
-     */
-    id: ID;
-    hasUnseenStory: boolean;
-    story: null | {
-      /**
-       * @format uuid
-       * @example ["f9afaf91-79dd-4e51-846a-a2940aefbda2"]
-       */
-      id: ID;
-      creator: {
-        /**
-         * @pattern ^[0-9]+$
-         * @example ["23161357"]
-         */
-        id: ID;
-        /**
-         * @format uri
-         * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-         * @gqlArg `width: Int [50, 70, 300, 28, 150]`
-         */
-        profileImageURL: string;
-        __typename: "User";
-      };
-      __typename: "Story";
-    };
-    __typename: "StoryPreview";
-  };
-  currentUser: null | {
-    /**
-     * @pattern ^[0-9]+$
-     * @example ["23161357"]
-     */
-    id: ID;
-    /**
-     * @format uri
-     * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
-     * @gqlArg `width: Int [50, 70, 300, 28, 150]`
-     */
-    profileImageURL: string;
-    __typename: "User";
-  };
-};
-
-export type SelfStoryShelfPreviewResponse = QueryResponse<
-  SelfStoryShelfPreviewData,
-  "SelfStoryShelfPreview"
->;
 
 export type SessionInviteLinkVariables = {
   sessionID: ID;
@@ -99490,8 +100214,8 @@ export type SettingsConnectionsInstagramConnectionData = {
     accountConnections: {
       instagram:
         | null
-        | SettingsConnectionsInstagramConnection_Instagram
-        | SettingsConnectionsInstagramConnection_Instagram[];
+        | SettingsConnectionsInstagramConnection_AccountConnectionSetInstagram
+        | SettingsConnectionsInstagramConnection_AccountConnectionSetInstagram[];
       __typename: "AccountConnectionSet";
     };
     __typename: "User";
@@ -100350,7 +101074,7 @@ export type ShoutoutHighlightContentQueryData = {
                 /**
                  * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
                  * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-                 * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+                 * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
                  */
                 boxArtURL: string;
                 /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -101325,7 +102049,7 @@ export type StatsWidgetData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -101465,22 +102189,6 @@ export type StorySettingsData = {
 };
 
 export type StorySettingsResponse = QueryResponse<StorySettingsData, "StorySettings">;
-
-export type StoryShelfPreviewsVariables = { input: StoryPreviewsWithOrderInput };
-
-export type StoryShelfPreviewsData = {
-  storyPreviewsWithOrder: {
-    previews: StoryShelfPreviewFragment[];
-    hasNextPage: boolean;
-    isFresh: boolean;
-    __typename: "StoryPreviewsWithOrder";
-  };
-};
-
-export type StoryShelfPreviewsResponse = QueryResponse<
-  StoryShelfPreviewsData,
-  "StoryShelfPreviews"
->;
 
 export type StorySummaryVariables = { input: EnumOrInput };
 
@@ -101860,7 +102568,7 @@ export type StreamerCardData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -102295,8 +103003,8 @@ export type StreamPageSignupCurrentUserData = {
     accountConnections: {
       instagram:
         | null
-        | StreamPageSignupCurrentUser_Instagram
-        | StreamPageSignupCurrentUser_Instagram[];
+        | StreamPageSignupCurrentUser_AccountConnectionSetInstagram
+        | StreamPageSignupCurrentUser_AccountConnectionSetInstagram[];
       youtube: {
         /**
          * @format uri
@@ -102361,7 +103069,7 @@ export type StreamPreviewStreamQueryData = {
         /**
          * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
          * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+         * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
          */
         boxArtURL: string;
         /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
@@ -102668,7 +103376,7 @@ export type StreamScheduleData = {
           lengthSeconds: number;
           /**
            * @format uint32
-           * @example [0, 772963, 277364, 171376, 171377, 163669]
+           * @example [0, 772963, 277364, 171376, 171378, 171377]
            */
           viewCount: number;
           /**
@@ -102770,7 +103478,7 @@ export type StreamScheduleData = {
             /**
              * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
              * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
-             * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 113, 160]`
+             * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
              */
             boxArtURL: string;
             __typename: "Game";
@@ -102966,6 +103674,7 @@ export type StreamSummaryPageGetStreamSummaryMetricsVariables = {
   curatorRoles: EnumOrInput[];
   after?: null | Cursor;
   sort?: null | RecapCandidateSort;
+  altView?: null | boolean;
 };
 
 export type StreamSummaryPageGetStreamSummaryMetricsData = {
@@ -103012,7 +103721,7 @@ export type StreamSummaryPageGetStreamSummaryMetricsData = {
                 title: null | string;
                 /**
                  * @format uint32
-                 * @example [0, 772963, 277364, 171376, 171377, 163669]
+                 * @example [0, 772963, 277364, 171376, 171378, 171377]
                  */
                 viewCount: number;
                 /**
@@ -109014,11 +109723,13 @@ export type UserRolesCacheQueryVariables = {
   includeArtists: boolean;
   includeLeadMods: boolean;
   includeAgents: boolean;
+  includeApprenticeMods: boolean;
   modsCursor?: null | Cursor;
   vipsCursor?: null | Cursor;
   artistsCursor?: null | Cursor;
   leadModsCursor?: null | Cursor;
   agentsCursor?: null | Cursor;
+  apprenticeModsCursor?: null | Cursor;
 };
 
 export type UserRolesCacheQueryData = {
@@ -109198,6 +109909,44 @@ export type UserRolesCacheQueryData = {
        * @example [0]
        */
       totalCount: number;
+      __typename: "UsersWithRoleConnection";
+    };
+    /**
+     * @aliasFor usersWithRole
+     * @directive include(if: $includeApprenticeMods)
+     */
+    apprenticeMods?: {
+      edges: {
+        cursor: Cursor;
+        /**
+         * @format date-time
+         * @example ["2025-12-17T21:34:38.566999898Z"]
+         */
+        grantedAt: string;
+        node: null | {
+          /**
+           * @pattern ^[0-9]+$
+           * @example ["23161357"]
+           */
+          id: ID;
+          /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+          displayName: string;
+          /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+          login: string;
+          /**
+           * @format uri
+           * @example ["https://static-cdn.jtvnw.net/jtv_user_pictures/7db44749-286f-4db0-9c99-574b16170d44-profile_image-70x70.png", "https://static-cdn.jtvnw.net/jtv_user_pictures/3c3366d7-728a-4204-bfdd-7c823858e4d9-profile_image-70x70.png"]
+           * @gqlArg `width: Int [50, 70, 300, 28, 150]`
+           */
+          profileImageURL: string;
+          __typename: "User";
+        };
+        __typename: "UsersWithRoleEdge";
+      }[];
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
       __typename: "UsersWithRoleConnection";
     };
     /**
@@ -110378,7 +111127,7 @@ export type VideoMetadataData = {
     followers: {
       /**
        * @format uint32
-       * @example [0, 2430015, 2459534, 522430, 2471025, 2485645]
+       * @example [0, 2430015, 2459534, 522430, 2471025, 2511234]
        */
       totalCount: null | number;
       __typename: "FollowerConnection";
@@ -110386,7 +111135,22 @@ export type VideoMetadataData = {
     __typename: "User";
   };
   currentUser: null | VideoMetadataUser;
-  video: null | VideoMetadataVideo;
+  video:
+    | null
+    | (VideoMetadataVideo & {
+        owner: null | {
+          /**
+           * @pattern ^[0-9]+$
+           * @example ["23161357"]
+           */
+          id: ID;
+          self: null | {
+            isEditor: boolean;
+            __typename: "UserSelfConnection";
+          };
+          __typename: "User";
+        };
+      });
 };
 
 export type VideoMetadataResponse = QueryResponse<VideoMetadataData, "VideoMetadata">;
@@ -111749,6 +112513,34 @@ export type ViewerCardCommunityMomentsResponse = QueryResponse<
   "ViewerCard_CommunityMoments"
 >;
 
+export type ViewerCardGiftChannelVariables = {
+  channelID: ID;
+  giftRecipientLogin: string;
+  withStandardGifting: boolean;
+};
+
+export type ViewerCardGiftChannelData = {
+  /** @aliasFor user */
+  giftChannelUser: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+    login: string;
+    /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+    displayName: string;
+    subscriptionProducts: null | SubscriptionProduct[];
+    __typename: "User";
+  };
+};
+
+export type ViewerCardGiftChannelResponse = QueryResponse<
+  ViewerCardGiftChannelData,
+  "ViewerCardGiftChannel"
+>;
+
 export type ViewerCardHeaderVariables = {
   targetLogin: string;
   channelID: ID;
@@ -112002,6 +112794,7 @@ export type ViewerDiscoveryNewVsReturningVariables = {
   endAt: string;
   /** @format int32 */
   numberOfIntervals: number;
+  altView?: null | boolean;
 };
 
 export type ViewerDiscoveryNewVsReturningData = {
@@ -112377,6 +113170,536 @@ export type VODPreviewOverlayData = {
 };
 
 export type VODPreviewOverlayResponse = QueryResponse<VODPreviewOverlayData, "VODPreviewOverlay">;
+
+export type VodStreamActivityCanCreateClipVariables = {
+  broadcasterID?: null | ID;
+  vodID?: null | ID;
+};
+
+export type VodStreamActivityCanCreateClipData = {
+  canCreateClip: {
+    isAllowed: boolean;
+    /** @example ["DJ_CATEGORY_NOT_CLIPPABLE"] */
+    errorCode: null | ClipCreationPermissionEligibilityErrorCode;
+    /**
+     * @format uint32
+     * @example [0]
+     */
+    requiredFollowingLengthMinutes: number;
+    __typename: "ClipCreationPermissionEligibility";
+  };
+};
+
+export type VodStreamActivityCanCreateClipResponse = QueryResponse<
+  VodStreamActivityCanCreateClipData,
+  "VodStreamActivityCanCreateClip"
+>;
+
+export type VodStreamActivityChannelEditorsVariables = { channelID: ID };
+
+export type VodStreamActivityChannelEditorsData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    editors: {
+      edges: {
+        node: null | {
+          /**
+           * @pattern ^[0-9]+$
+           * @example ["23161357"]
+           */
+          id: ID;
+          __typename: "User";
+        };
+        __typename: string;
+      }[];
+      __typename: "EditorConnection";
+    };
+    __typename: "User";
+  };
+};
+
+export type VodStreamActivityChannelEditorsResponse = QueryResponse<
+  VodStreamActivityChannelEditorsData,
+  "VodStreamActivityChannelEditors"
+>;
+
+export type VodStreamActivityChatReplayVariables = {
+  videoID: ID;
+  /** @format int32 */
+  contentOffsetSeconds?: null | number;
+  cursor?: null | Cursor;
+};
+
+export type VodStreamActivityChatReplayData = {
+  video: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["2323270866"]
+     */
+    id: ID;
+    comments: {
+      edges: {
+        cursor: Cursor;
+        node: {
+          /**
+           * @format uuid
+           * @example ["0c666d34-a89b-43db-a68c-317d5624b492"]
+           */
+          id: ID;
+          commenter: {
+            /**
+             * @pattern ^[0-9]+$
+             * @example ["23161357"]
+             */
+            id: ID;
+            /** @example ["Twitch", "CD PROJEKT RED", "LIRIK", "forsen", "ayuuexe", "xQc", "RSDragonwilds"] */
+            displayName: string;
+            __typename: "User";
+          };
+          /**
+           * @format uint32
+           * @example [37, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+           */
+          contentOffsetSeconds: number;
+          message: {
+            fragments: {
+              emote: null | {
+                /** @example ["emotesv2_dcd06b30a5c24f6eb871e8f5edbd44f7;0;8", "emotesv2_dcd06b30a5c24f6eb871e8f5edbd44f7;10;18"] */
+                id: ID;
+                /** @example ["emotesv2_dcd06b30a5c24f6eb871e8f5edbd44f7", "emotesv2_df1b3a19d9fc4bff81429afdfb46fff0"] */
+                emoteID: ID;
+                __typename: "EmbeddedEmote";
+              };
+              /** @example ["DinoDance", " "] */
+              text: string;
+              __typename: "VideoCommentMessageFragment";
+            }[];
+            /**
+             * @pattern ^#[0-9a-fA-F]{6}$
+             * @example ["#1E90FF", "#FFD400", "#31ECA5", "#CC0000", "#00FF7F", "#FF0000", "#FF69B4"]
+             */
+            userColor: null | string;
+            __typename: "VideoCommentMessage";
+          };
+          __typename: "VideoComment";
+        };
+        __typename: "VideoCommentEdge";
+      }[];
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      __typename: "VideoCommentConnection";
+    };
+    __typename: "Video";
+  };
+};
+
+export type VodStreamActivityChatReplayResponse = QueryResponse<
+  VodStreamActivityChatReplayData,
+  "VodStreamActivityChatReplay"
+>;
+
+export type VodStreamActivityClipBySlugVariables = { slug: ID };
+
+export type VodStreamActivityClipBySlugData = { clip: null | VodStreamActivityClip };
+
+export type VodStreamActivityClipBySlugResponse = QueryResponse<
+  VodStreamActivityClipBySlugData,
+  "VodStreamActivityClipBySlug"
+>;
+
+export type VodStreamActivityClipDownloadVariables = { slug: ID };
+
+export type VodStreamActivityClipDownloadData = {
+  clip: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["3942697259"]
+     */
+    id: ID;
+    /** @example ["EphemeralEncouragingBulgogiPraiseIt-98gnj_-unqEO0uvs", "CredulousBlightedSquirrelOSkomodo-GdY_nETXjEzIz_gm"] */
+    slug: string;
+    /**
+     * @format date-time
+     * @example ["2020-12-09T19:18:10Z", "2021-04-04T21:34:33Z"]
+     */
+    createdAt: string;
+    assets: {
+      /** @example ["ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/LANDSCAPE", "11475820-a955-419c-b1a4-ae2dbfa63920/LANDSCAPE"] */
+      id: ID;
+      /**
+       * @format float
+       * @example [1.7777777777777777, 0.5625, 0.5627198124267292, 0.5555555555555556, 0.5660377358490566]
+       */
+      aspectRatio: number;
+      /**
+       * @format date-time
+       * @example ["2026-11-23T06:08:15.52536729Z", "2026-11-23T06:18:28.228812096Z"]
+       */
+      createdAt: string;
+      downloadQualities: {
+        /** @example ["-1", "1080", "720", "480", "360", "900", "1170", "608"] */
+        quality: string;
+        /** @example ["", "https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/1080/index.mp4", "https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/720/index.mp4"] */
+        sourceURL: string;
+        __typename: "ClipVideoQuality";
+      }[];
+      __typename: "ClipAsset";
+    }[];
+    playbackAccessToken: {
+      /** @example ["deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"] */
+      signature: string;
+      /** @example ["{\"authorization\":{\"forbidden\":false,\"reason\":\"\"},\"clip_uri\":\"https://d1ndex63qxojbr.cloudfront.net/nauth/ce4b4ef1-4e8d-4391-bff6-2bc4c5506a4d/landscape/avc/360/index.mp4\",\"clip_slug\":\"DeliciousDelightfulPicklesWOOP\",\"device_id\":null,\"expires\":1792252612,\"user_id\":\"\",\"version\":3}"] */
+      value: string;
+      __typename: "PlaybackAccessToken";
+    };
+    __typename: "Clip";
+  };
+};
+
+export type VodStreamActivityClipDownloadResponse = QueryResponse<
+  VodStreamActivityClipDownloadData,
+  "VodStreamActivityClipDownload"
+>;
+
+export type VodStreamActivityClipsVariables = {
+  videoID: ID;
+  sort: SortOrder;
+};
+
+export type VodStreamActivityClipsData = {
+  video: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["2323270866"]
+     */
+    id: ID;
+    clips: null | VodStreamActivityClips_VideoClips | VodStreamActivityClips_VideoClips[];
+    __typename: "Video";
+  };
+};
+
+export type VodStreamActivityClipsResponse = QueryResponse<
+  VodStreamActivityClipsData,
+  "VodStreamActivityClips"
+>;
+
+export type VodStreamActivitySwitcherVariables = {
+  login: string;
+  /** @format int32 */
+  first: number;
+};
+
+export type VodStreamActivitySwitcherData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    videos: null | {
+      edges: {
+        node: null | {
+          /**
+           * @pattern ^[0-9]+$
+           * @example ["2323270866"]
+           */
+          id: ID;
+          /** @example ["Twitch Recap: 2024 according to Twitch Chat!", "REDstreams — Cyberpunk 2077: Edgerunners 2 Update (2.5) | Overview"] */
+          title: null | string;
+          /**
+           * @format date-time
+           * @example ["2024-12-10T16:45:35Z", "2026-10-27T15:45:17Z"]
+           */
+          createdAt: string;
+          /**
+           * @format uint32
+           * @example [15389, 4359, 4621, 621, 4472]
+           */
+          lengthSeconds: number;
+          scope: UnknownValue;
+          __typename: "Video";
+        };
+        __typename: "VideoEdge";
+      }[];
+      __typename: "VideoConnection";
+    };
+    __typename: "User";
+  };
+};
+
+export type VodStreamActivitySwitcherResponse = QueryResponse<
+  VodStreamActivitySwitcherData,
+  "VodStreamActivitySwitcher"
+>;
+
+export type VodStreamActivityTimeseriesVariables = {
+  channelID: ID;
+  /** @format time */
+  startAt: string;
+  /** @format time */
+  endAt: string;
+  timeZone: string;
+  granularity?: null | Granularity;
+};
+
+export type VodStreamActivityTimeseriesData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    timeseriesStats: {
+      /** @example ["DAY", "WEEK", "MONTH"] */
+      granularity: Granularity;
+      averageViewers: {
+        /**
+         * @format date-time
+         * @example ["2026-09-28T21:00:00Z", "2026-09-29T21:00:00Z"]
+         */
+        timestamp: string;
+        /**
+         * @format int32
+         * @example [0, 2, 1]
+         */
+        value: number;
+        __typename: "TimeseriesItem";
+      }[];
+      chatMessages:
+        | null
+        | VodStreamActivityTimeseries_ChatMessages
+        | VodStreamActivityTimeseries_ChatMessages[];
+      uniqueChatters: {
+        /**
+         * @format date-time
+         * @example ["2026-09-28T21:00:00Z", "2026-09-29T21:00:00Z"]
+         */
+        timestamp: string;
+        /**
+         * @format int32
+         * @example [0, 2, 1]
+         */
+        value: number;
+        __typename: "TimeseriesItem";
+      }[];
+      follows: {
+        /**
+         * @format date-time
+         * @example ["2026-09-28T21:00:00Z", "2026-09-29T21:00:00Z"]
+         */
+        timestamp: string;
+        /**
+         * @format int32
+         * @example [0, 2, 1]
+         */
+        value: number;
+        __typename: "TimeseriesItem";
+      }[];
+      newSubscriptions:
+        | null
+        | VodStreamActivityTimeseries_NewSubscriptions
+        | VodStreamActivityTimeseries_NewSubscriptions[];
+      __typename: "TimeseriesStats";
+    };
+    __typename: "User";
+  };
+};
+
+export type VodStreamActivityTimeseriesResponse = QueryResponse<
+  VodStreamActivityTimeseriesData,
+  "VodStreamActivityTimeseries"
+>;
+
+export type VodStreamActivityTopClipsVariables = {
+  channelID: ID;
+  broadcastID: ID;
+};
+
+export type VodStreamActivityTopClipsData = {
+  user: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["23161357"]
+     */
+    id: ID;
+    clips: null | {
+      edges: {
+        node: null | VodStreamActivityClip;
+        __typename: "ClipEdge";
+      }[];
+      pageInfo: null | {
+        hasNextPage: boolean;
+        __typename: "PageInfo";
+      };
+      __typename: "ClipConnection";
+    };
+    __typename: "User";
+  };
+};
+
+export type VodStreamActivityTopClipsResponse = QueryResponse<
+  VodStreamActivityTopClipsData,
+  "VodStreamActivityTopClips"
+>;
+
+export type VodStreamActivityVideoVariables = { videoID: ID };
+
+export type VodStreamActivityVideoData = {
+  video: null | {
+    /**
+     * @pattern ^[0-9]+$
+     * @example ["2323270866"]
+     */
+    id: ID;
+    /** @example ["ARCHIVE", "HIGHLIGHT", "UPLOAD"] */
+    broadcastType: BroadcastType;
+    /**
+     * ⚠️ Low confidence about: nullable
+     * @format date-time
+     */
+    recordedAt: null | string;
+    /**
+     * @format uint32
+     * @example [15389, 4359, 4621, 621, 4472]
+     */
+    lengthSeconds: number;
+    /**
+     * @format uri
+     * @example ["https://d2nvs31859zcd8.cloudfront.net/f6fb26a4fc319171fbd4_12826_1816688726_67c67a23-a2fb-4221-9df3-604bd9d487dc/storyboards/1816688726-info.json", "https://d1m7jfoe9zdc1j.cloudfront.net/82ef4729c6011d6072e2_twitch_43295848617_1733849129/storyboards/2323270866-info.json"]
+     */
+    seekPreviewsURL: string;
+    broadcastIdentifier: {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["319108158181"]
+       */
+      id: ID;
+      __typename: "BroadcastIdOnly";
+    };
+    owner: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["23161357"]
+       */
+      id: ID;
+      /** @example ["lirik", "twitch", "cdprojektred", "forsen", "tickett_", "st1mgreeen", "lipton_18"] */
+      login: string;
+      __typename: "User";
+    };
+    game: null | {
+      /**
+       * @pattern ^[0-9]+$
+       * @example ["509672"]
+       */
+      id: ID;
+      /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+      displayName: string;
+      /**
+       * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
+       * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
+       * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
+       */
+      boxArtURL: string;
+      __typename: "Game";
+    };
+    muteInfo: {
+      mutedSegmentConnection: null | {
+        nodes: {
+          /**
+           * @format int32
+           * @example [0, 4322, 4682, 5764, 10264, 15304]
+           */
+          offset: number;
+          /**
+           * @format uint32
+           * @example [180, 182, 184, 181]
+           */
+          duration: number;
+          __typename: "VideoMutedSegment";
+        }[];
+        __typename: "VideoMutedSegmentConnection";
+      };
+      tracks: null | {
+        id: ID;
+        /** ⚠️ Low confidence about: nullable */
+        title: null | string;
+        performer: UnknownValue;
+        /**
+         * ⚠️ Low confidence about: nullable
+         * @format uint32
+         */
+        muteOffsetSeconds: null | number;
+        /**
+         * ⚠️ Low confidence about: nullable
+         * @format uint32
+         */
+        muteDurationSeconds: null | number;
+        __typename: "FlaggedTrack";
+      };
+      __typename: "VideoMuteInfo";
+    };
+    bookmarks: null | VodStreamActivityVideo_Bookmarks | VodStreamActivityVideo_Bookmarks[];
+    moments: {
+      edges: {
+        node: null | {
+          /** @example ["537d53b6647d10002e05b2b25c756d2a", "eda22ff95fe71aa7cf66548dcae78e19"] */
+          id: ID;
+          /**
+           * @format uint32
+           * @example [0, 1844000, 45731000, 5489000, 4725000, 3034000]
+           */
+          positionMilliseconds: number;
+          /**
+           * @format uint32
+           * @example [0, 1844000, 43887000, 31000, 5489000, 16316000]
+           */
+          durationMilliseconds: number;
+          /** @example ["Just Chatting", "Grand Theft Auto V", "Terraria", "End of Abyss", "South Park: Snow Day!", "4D Golf", "Bloody Ink"] */
+          description: string;
+          details:
+            | null
+            | {
+                game: null | {
+                  /**
+                   * @pattern ^[0-9]+$
+                   * @example ["509672"]
+                   */
+                  id: ID;
+                  /** @example ["IRL", "Cyberpunk 2077", "Just Chatting", "Special Events", "Gwent: The Witcher Card Game", "Grand Theft Auto V", "DayZ"] */
+                  displayName: string;
+                  /**
+                   * @example ["https://static-cdn.jtvnw.net/ttv-boxart/509672-{width}x{height}.jpg", "https://static-cdn.jtvnw.net/ttv-boxart/65876-{width}x{height}.jpg"]
+                   * @gqlArg `width: Int [52, 144, 40, 285, 250, 188, 90, 85, 200, 120]`
+                   * @gqlArg `height: Int [72, 192, 56, 380, 300, 250, 55, 120, 53, 113]`
+                   */
+                  boxArtURL: string;
+                  __typename: "Game";
+                };
+                __typename: "GameChangeMomentDetails";
+              }
+            | { __typename: "HearthstoneMomentDetails" }
+            | { __typename: "OverwatchMomentDetails" }
+            | { __typename: "PUBGMomentDetails" };
+          __typename: "VideoMoment";
+        };
+        __typename: "VideoMomentEdge";
+      }[];
+      __typename: "VideoMomentConnection";
+    };
+    __typename: "Video";
+  };
+};
+
+export type VodStreamActivityVideoResponse = QueryResponse<
+  VodStreamActivityVideoData,
+  "VodStreamActivityVideo"
+>;
 
 export type WalletBalancesVariables = { bestGuessCountryCode: string };
 
@@ -115418,6 +116741,20 @@ export type CreateGameApplicationResponse = QueryResponse<
   "CreateGameApplication"
 >;
 
+export type CreateHostTrainShareCodeVariables = { input: EnumOrInput };
+
+export type CreateHostTrainShareCodeData = {
+  createHostTrainShareCode:
+    | null
+    | CreateHostTrainShareCode_CreateHostTrainShareCode
+    | CreateHostTrainShareCode_CreateHostTrainShareCode[];
+};
+
+export type CreateHostTrainShareCodeResponse = QueryResponse<
+  CreateHostTrainShareCodeData,
+  "CreateHostTrainShareCode"
+>;
+
 export type CreateModCommentVariables = { input: EnumOrInput };
 
 export type CreateModCommentData = {
@@ -116372,6 +117709,20 @@ export type DeleteUserPasskeyData = {
 
 export type DeleteUserPasskeyResponse = QueryResponse<DeleteUserPasskeyData, "DeleteUserPasskey">;
 
+export type DeleteUserViewedVideoVariables = { input: EnumOrInput };
+
+export type DeleteUserViewedVideoData = {
+  deleteUserViewedVideo:
+    | null
+    | DeleteUserViewedVideo_DeleteUserViewedVideo
+    | DeleteUserViewedVideo_DeleteUserViewedVideo[];
+};
+
+export type DeleteUserViewedVideoResponse = QueryResponse<
+  DeleteUserViewedVideoData,
+  "DeleteUserViewedVideo"
+>;
+
 export type DeleteVideoCommentVariables = { commentID: ID };
 
 export type DeleteVideoCommentData = { deleteVideoComment: { __typename: string } };
@@ -116671,17 +118022,6 @@ export type DisbandCollaborationGroupData = {
 export type DisbandCollaborationGroupResponse = QueryResponse<
   DisbandCollaborationGroupData,
   "DisbandCollaborationGroup"
->;
-
-export type DiscoveryFeedFollowUserVariables = { input: FollowUserInput };
-
-export type DiscoveryFeedFollowUserData = {
-  followUser: null | DiscoveryFeedFollowUser_FollowUser | DiscoveryFeedFollowUser_FollowUser[];
-};
-
-export type DiscoveryFeedFollowUserResponse = QueryResponse<
-  DiscoveryFeedFollowUserData,
-  "DiscoveryFeed_FollowUser"
 >;
 
 export type DiscoveryPreferenceMutationVariables = { input: EnumOrInput };
@@ -117040,6 +118380,12 @@ export type EditVideoPropertiesModalUpdateVideoResponse = QueryResponse<
   EditVideoPropertiesModalUpdateVideoData,
   "EditVideoPropertiesModal_UpdateVideo"
 >;
+
+export type EjectTrainVariables = { input: EnumOrInput };
+
+export type EjectTrainData = { ejectTrain: null | EjectTrain_EjectTrain | EjectTrain_EjectTrain[] };
+
+export type EjectTrainResponse = QueryResponse<EjectTrainData, "EjectTrain">;
 
 export type EmoteLevelingOpenChestsVariables = { input: EnumOrInput };
 
@@ -117935,6 +119281,20 @@ export type GifSettingsPageUpdateChannelBenefitStateResponse = QueryResponse<
   "GifSettingsPage_UpdateChannelBenefitState"
 >;
 
+export type GifSettingsPageUpdateChannelGifSettingsVariables = { input: EnumOrInput };
+
+export type GifSettingsPageUpdateChannelGifSettingsData = {
+  updateChannelGifSettings:
+    | null
+    | GifSettingsPageUpdateChannelGifSettings_UpdateChannelGifSettings
+    | GifSettingsPageUpdateChannelGifSettings_UpdateChannelGifSettings[];
+};
+
+export type GifSettingsPageUpdateChannelGifSettingsResponse = QueryResponse<
+  GifSettingsPageUpdateChannelGifSettingsData,
+  "GifSettingsPage_UpdateChannelGifSettings"
+>;
+
 export type GiftFreeSubsQuickActionRedeemCreatorGiftVariables = { input: EnumOrInput };
 
 export type GiftFreeSubsQuickActionRedeemCreatorGiftData = {
@@ -118529,22 +119889,6 @@ export type MWebDoNotRenewSubscriptionResponse = QueryResponse<
   "MWebDoNotRenewSubscription"
 >;
 
-export type MwebVerticalFeedReportFeedInteractionsVariables = {
-  input: ReportFeedInteractionsInput;
-};
-
-export type MwebVerticalFeedReportFeedInteractionsData = {
-  reportFeedInteractions:
-    | null
-    | MwebVerticalFeedReportFeedInteractions_ReportFeedInteractions
-    | MwebVerticalFeedReportFeedInteractions_ReportFeedInteractions[];
-};
-
-export type MwebVerticalFeedReportFeedInteractionsResponse = QueryResponse<
-  MwebVerticalFeedReportFeedInteractionsData,
-  "MwebVerticalFeed_ReportFeedInteractions"
->;
-
 export type NotifyGuestStarFollowersVariables = { input: EnumOrInput };
 
 export type NotifyGuestStarFollowersData = {
@@ -118839,6 +120183,20 @@ export type PrimeSubscribeSpendPrimeSubscriptionCreditData = {
 export type PrimeSubscribeSpendPrimeSubscriptionCreditResponse = QueryResponse<
   PrimeSubscribeSpendPrimeSubscriptionCreditData,
   "PrimeSubscribe_SpendPrimeSubscriptionCredit"
+>;
+
+export type ProfileSetupUpdateCrossPostReminderVariables = { input: EnumOrInput };
+
+export type ProfileSetupUpdateCrossPostReminderData = {
+  updateCreatorCoachSettings:
+    | null
+    | ProfileSetupUpdateCrossPostReminder_UpdateCreatorCoachSettings
+    | ProfileSetupUpdateCrossPostReminder_UpdateCreatorCoachSettings[];
+};
+
+export type ProfileSetupUpdateCrossPostReminderResponse = QueryResponse<
+  ProfileSetupUpdateCrossPostReminderData,
+  "ProfileSetupUpdateCrossPostReminder"
 >;
 
 export type PromoteViewerFromRTJQueueVariables = { input: EnumOrInput };
@@ -119645,6 +121003,20 @@ export type SecurityPageLogoutFromAllResponse = QueryResponse<
   "SecurityPage_LogoutFromAll"
 >;
 
+export type SelectDropsRewardOptionVariables = { input: EnumOrInput };
+
+export type SelectDropsRewardOptionData = {
+  selectDropsRewardOption:
+    | null
+    | SelectDropsRewardOption_SelectDropsRewardOption
+    | SelectDropsRewardOption_SelectDropsRewardOption[];
+};
+
+export type SelectDropsRewardOptionResponse = QueryResponse<
+  SelectDropsRewardOptionData,
+  "SelectDropsRewardOption"
+>;
+
 export type SendAnimatedChatMessageVariables = { input: EnumOrInput };
 
 export type SendAnimatedChatMessageData = {
@@ -119737,6 +121109,20 @@ export type SendHighlightedChatMessageData = {
 export type SendHighlightedChatMessageResponse = QueryResponse<
   SendHighlightedChatMessageData,
   "SendHighlightedChatMessage"
+>;
+
+export type SendHostTrainHeartbeatVariables = { input: EnumOrInput };
+
+export type SendHostTrainHeartbeatData = {
+  sendHostTrainHeartbeat:
+    | null
+    | SendHostTrainHeartbeat_SendHostTrainHeartbeat
+    | SendHostTrainHeartbeat_SendHostTrainHeartbeat[];
+};
+
+export type SendHostTrainHeartbeatResponse = QueryResponse<
+  SendHostTrainHeartbeatData,
+  "SendHostTrainHeartbeat"
 >;
 
 export type SendPinnedChatMessageVariables = { input: EnumOrInput };
@@ -120794,6 +122180,20 @@ export type StopHostTrainData = {
 
 export type StopHostTrainResponse = QueryResponse<StopHostTrainData, "StopHostTrain">;
 
+export type StreamCoachCrossPostReminderAlertTurnOffVariables = { input: EnumOrInput };
+
+export type StreamCoachCrossPostReminderAlertTurnOffData = {
+  updateCreatorCoachSettings:
+    | null
+    | StreamCoachCrossPostReminderAlertTurnOff_UpdateCreatorCoachSettings
+    | StreamCoachCrossPostReminderAlertTurnOff_UpdateCreatorCoachSettings[];
+};
+
+export type StreamCoachCrossPostReminderAlertTurnOffResponse = QueryResponse<
+  StreamCoachCrossPostReminderAlertTurnOffData,
+  "StreamCoachCrossPostReminderAlert_TurnOff"
+>;
+
 export type StreamDelayWidgetMutationVariables = { input: EnumOrInput };
 
 export type StreamDelayWidgetMutationData = {
@@ -120821,6 +122221,17 @@ export type SubBadgeCarouselDescriptionFollowResponse = QueryResponse<
   SubBadgeCarouselDescriptionFollowData,
   "SubBadgeCarouselDescription_Follow"
 >;
+
+export type SubmitAppFeedbackVariables = { input: EnumOrInput };
+
+export type SubmitAppFeedbackData = {
+  submitAppFeedback:
+    | null
+    | SubmitAppFeedback_SubmitAppFeedback
+    | SubmitAppFeedback_SubmitAppFeedback[];
+};
+
+export type SubmitAppFeedbackResponse = QueryResponse<SubmitAppFeedbackData, "SubmitAppFeedback">;
 
 export type SubmitCopyrightClaimVariables = { input: EnumOrInput };
 
@@ -121361,6 +122772,20 @@ export type UnassignChannelRoleData = {
 export type UnassignChannelRoleResponse = QueryResponse<
   UnassignChannelRoleData,
   "UnassignChannelRole"
+>;
+
+export type UnassignChannelRolesByTypeVariables = { input: EnumOrInput };
+
+export type UnassignChannelRolesByTypeData = {
+  unassignChannelRolesByType:
+    | null
+    | UnassignChannelRolesByType_UnassignChannelRolesByType
+    | UnassignChannelRolesByType_UnassignChannelRolesByType[];
+};
+
+export type UnassignChannelRolesByTypeResponse = QueryResponse<
+  UnassignChannelRolesByTypeData,
+  "UnassignChannelRolesByType"
 >;
 
 export type UnassignLeadModVariables = { input: EnumOrInput };
@@ -123464,6 +124889,7 @@ export type QueryVariablesMap = {
   AdvancedBroadcastEligibility: AdvancedBroadcastEligibilityVariables;
   AdvancedSettingsSectionSubsAdFree_Query: AdvancedSettingsSectionSubsAdFreeQueryVariables;
   AffiliateReengagementQuery: Record<string, never>;
+  AgencyTalent: AgencyTalentVariables;
   aggregateReactionsBreakdownByContentKeys: AggregateReactionsBreakdownByContentKeysVariables;
   AiConsent: Record<string, never>;
   AlertAssets: AlertAssetsVariables;
@@ -123757,6 +125183,14 @@ export type QueryVariablesMap = {
   ClipComments: ClipCommentsVariables;
   ClipContent_Editor: ClipContentEditorVariables;
   ClipCreatorRecapStatuses: ClipCreatorRecapStatusesVariables;
+  ClipFeedCategoryClips: ClipFeedCategoryClipsVariables;
+  ClipFeedChannelClips: ClipFeedChannelClipsVariables;
+  ClipFeedChatReplay: ClipFeedChatReplayVariables;
+  ClipFeedEditDetails: ClipFeedEditDetailsVariables;
+  ClipFeedLandedClip: ClipFeedLandedClipVariables;
+  ClipFeedRecommendations: ClipFeedRecommendationsVariables;
+  ClipFeedShareDetails: ClipFeedShareDetailsVariables;
+  ClipFeedSuggestions: ClipFeedSuggestionsVariables;
   ClipMetadata: ClipMetadataVariables;
   ClipMetadataBroadcastInfoQuery: ClipMetadataBroadcastInfoQueryVariables;
   ClipMetadataVodInfoQuery: ClipMetadataVodInfoQueryVariables;
@@ -123985,6 +125419,7 @@ export type QueryVariablesMap = {
   DropsCodeRewardDetails: DropsCodeRewardDetailsVariables;
   DropsInventoryRewardGroupStatus: DropsInventoryRewardGroupStatusVariables;
   DropsPrivateCallout: DropsPrivateCalloutVariables;
+  DropsRewardOptions: DropsRewardOptionsVariables;
   DropV3OrganizationGames: DropV3OrganizationGamesVariables;
   DSAWizard_Query: DSAWizardQueryVariables;
   DVRAvailabilityQuery: DVRAvailabilityQueryVariables;
@@ -124188,6 +125623,7 @@ export type QueryVariablesMap = {
   GetYouTubeExportStatus: GetYouTubeExportStatusVariables;
   GifSettingsPageChannelBenefitState: GifSettingsPageChannelBenefitStateVariables;
   GifSettingsPage_ChannelProducts: GifSettingsPageChannelProductsVariables;
+  GifSettingsPage_GifCooldown: GifSettingsPageGifCooldownVariables;
   GiftCardRedemptionValidation_GetKeyStatus: GiftCardRedemptionValidationGetKeyStatusVariables;
   GiftHeroSlotNudge: GiftHeroSlotNudgeVariables;
   GiftRecipientSearchBar_SearchUsers: GiftRecipientSearchBarSearchUsersVariables;
@@ -124249,8 +125685,12 @@ export type QueryVariablesMap = {
   HomeTrackQuery: HomeTrackQueryVariables;
   HostTrainContent: HostTrainContentVariables;
   HostTrainPoll: HostTrainPollVariables;
+  HostTrainReportTrain: HostTrainReportTrainVariables;
   HostTrainSettingsChannel: HostTrainSettingsChannelVariables;
   HostTrainStationChannel: HostTrainStationChannelVariables;
+  HostTrainStationRestriction: HostTrainStationRestrictionVariables;
+  HostTrainStationRestrictions: HostTrainStationRestrictionsVariables;
+  HostTrainStationRestrictionsChannel: HostTrainStationRestrictionsChannelVariables;
   HypeTrainStreamCategory: HypeTrainStreamCategoryVariables;
   IdentityVerificationRequirement: Record<string, never>;
   IdentityVerificationRequirementMoneyBanner: Record<string, never>;
@@ -124258,6 +125698,7 @@ export type QueryVariablesMap = {
   IncomingAdAlert_SnoozeConfig: IncomingAdAlertSnoozeConfigVariables;
   IncomingRequests: IncomingRequestsVariables;
   IndividualStoryForViewers: IndividualStoryForViewersVariables;
+  InsightsAltViewAvailability: Record<string, never>;
   Inventory: InventoryVariables;
   InviteOnlyExtensionPage: InviteOnlyExtensionPageVariables;
   IsInLinkOutExperimentClusterQuery: IsInLinkOutExperimentClusterQueryVariables;
@@ -124270,6 +125711,7 @@ export type QueryVariablesMap = {
   LastUnbanRequest: LastUnbanRequestVariables;
   LeaderboardBadgePeriod: LeaderboardBadgePeriodVariables;
   LeaderboardSettings_GetLeaderboardSettings: LeaderboardSettingsGetLeaderboardSettingsVariables;
+  LeadModIDs: LeadModIDsVariables;
   LeftNavPayoutCategory: Record<string, never>;
   LegacyViewsTileQuery: LegacyViewsTileQueryVariables;
   LegendaryEmoteSeason: LegendaryEmoteSeasonVariables;
@@ -124335,12 +125777,13 @@ export type QueryVariablesMap = {
   MwebChannelVideoPage_Query: MwebChannelVideoPageQueryVariables;
   MwebChannelVODPage_Query: MwebChannelVODPageQueryVariables;
   MwebDirectoryAllQuery: MwebDirectoryAllQueryVariables;
+  MwebDirectoryCategoryClips: MwebDirectoryCategoryClipsVariables;
   MwebDirectoryCategoryInfoQuery: MwebDirectoryCategoryInfoQueryVariables;
   MwebDirectoryCategoryQuery: MwebDirectoryCategoryQueryVariables;
+  MwebDirectoryCategoryVideos: MwebDirectoryCategoryVideosVariables;
   MwebDirectoryCollectionQuery: MwebDirectoryCollectionQueryVariables;
   MwebDiscoveryCollaboratorsQuery: MwebDiscoveryCollaboratorsQueryVariables;
   MWebExpiredSubscriptionsQuery: MWebExpiredSubscriptionsQueryVariables;
-  MwebFeedStreamEndedOverlay: MwebFeedStreamEndedOverlayVariables;
   MwebFollowedOfflineChannelsQuery: MwebFollowedOfflineChannelsQueryVariables;
   MwebFollowingPageQuery: MwebFollowingPageQueryVariables;
   MwebFrontPageQuery: MwebFrontPageQueryVariables;
@@ -124352,12 +125795,8 @@ export type QueryVariablesMap = {
   MwebOfflineHomeClips_Query: MwebOfflineHomeClipsQueryVariables;
   MwebPrimeLinkQuery: Record<string, never>;
   MWebSkylineViewerSheet: MWebSkylineViewerSheetVariables;
-  MwebSubfeedByIdQuery: MwebSubfeedByIdQueryVariables;
-  MwebSubfeedCategorySlugQuery: MwebSubfeedCategorySlugQueryVariables;
-  MwebSubfeedCollectionSlugQuery: MwebSubfeedCollectionSlugQueryVariables;
-  MwebSubfeedsQuery: MwebSubfeedsQueryVariables;
   MWebTurboSubscriptionProduct: MWebTurboSubscriptionProductVariables;
-  MwebVerticalFeedItemsQuery: MwebVerticalFeedItemsQueryVariables;
+  MwebVerticalDirectory: MwebVerticalDirectoryVariables;
   MwebVideoPlayer_ViewCount: MwebVideoPlayerViewCountVariables;
   MWebViewerCardModLogsCount: MWebViewerCardModLogsCountVariables;
   MWebViewerSheet: MWebViewerSheetVariables;
@@ -124390,6 +125829,7 @@ export type QueryVariablesMap = {
   OneClickEligibility: OneClickEligibilityVariables;
   OnsiteNotifications_ListNotifications: OnsiteNotificationsListNotificationsVariables;
   OnsiteNotifications_Summary: Record<string, never>;
+  OnsiteNotifications_TargetUser: OnsiteNotificationsTargetUserVariables;
   OpenCallingCallerInfo: OpenCallingCallerInfoVariables;
   PartnerPlusPageQuery: PartnerPlusPageQueryVariables;
   PartnerPlusPendingGrant: PartnerPlusPendingGrantVariables;
@@ -124459,6 +125899,10 @@ export type QueryVariablesMap = {
   ProfileBannerPreferences: ProfileBannerPreferencesVariables;
   ProfileBannerSetting: Record<string, never>;
   ProfileImageSetting: Record<string, never>;
+  ProfileSetupPartnerInvite: Record<string, never>;
+  ProfileSetupProfileStep: ProfileSetupProfileStepVariables;
+  ProfileSetupRemindMe: ProfileSetupRemindMeVariables;
+  ProfileSetupSocialProfiles: Record<string, never>;
   ProgressionTrackSelections: ProgressionTrackSelectionsVariables;
   PromotionalBalancePayout: Record<string, never>;
   PubSubSimulator: PubSubSimulatorVariables;
@@ -124544,7 +125988,6 @@ export type QueryVariablesMap = {
   SecurityPage_UserSessions: SecurityPageUserSessionsVariables;
   SegmentPopover: SegmentPopoverVariables;
   SelfModStatus: SelfModStatusVariables;
-  SelfStoryShelfPreview: SelfStoryShelfPreviewVariables;
   SessionInviteLink: SessionInviteLinkVariables;
   Settings_ChannelChat_BannedChatters: SettingsChannelChatBannedChattersVariables;
   Settings_ChannelClipsSettings: SettingsChannelClipsSettingsVariables;
@@ -124637,7 +126080,6 @@ export type QueryVariablesMap = {
   StoryPreviewChannel: StoryPreviewChannelVariables;
   StoryPreviewsWithOrder: StoryPreviewsWithOrderVariables;
   StorySettings: Record<string, never>;
-  StoryShelfPreviews: StoryShelfPreviewsVariables;
   StorySummary: StorySummaryVariables;
   StreamAlertSetQuery: StreamAlertSetQueryVariables;
   StreamCategory: StreamCategoryVariables;
@@ -124909,6 +126351,7 @@ export type QueryVariablesMap = {
   ViewerCard: ViewerCardVariables;
   ViewerCardCommunityMomentCarousel_MomentBadge: ViewerCardCommunityMomentCarouselMomentBadgeVariables;
   ViewerCard_CommunityMoments: ViewerCardCommunityMomentsVariables;
+  ViewerCardGiftChannel: ViewerCardGiftChannelVariables;
   ViewerCardHeader: ViewerCardHeaderVariables;
   ViewerCardModLogs: ViewerCardModLogsVariables;
   ViewerCardModLogsAccessQuery: ViewerCardModLogsAccessQueryVariables;
@@ -124929,6 +126372,16 @@ export type QueryVariablesMap = {
   VIPs: VIPsVariables;
   VODMidrollManager: VODMidrollManagerVariables;
   VODPreviewOverlay: VODPreviewOverlayVariables;
+  VodStreamActivityCanCreateClip: VodStreamActivityCanCreateClipVariables;
+  VodStreamActivityChannelEditors: VodStreamActivityChannelEditorsVariables;
+  VodStreamActivityChatReplay: VodStreamActivityChatReplayVariables;
+  VodStreamActivityClipBySlug: VodStreamActivityClipBySlugVariables;
+  VodStreamActivityClipDownload: VodStreamActivityClipDownloadVariables;
+  VodStreamActivityClips: VodStreamActivityClipsVariables;
+  VodStreamActivitySwitcher: VodStreamActivitySwitcherVariables;
+  VodStreamActivityTimeseries: VodStreamActivityTimeseriesVariables;
+  VodStreamActivityTopClips: VodStreamActivityTopClipsVariables;
+  VodStreamActivityVideo: VodStreamActivityVideoVariables;
   WalletBalances: WalletBalancesVariables;
   WatchStreakExperiment: WatchStreakExperimentVariables;
   WatchTrackQuery: WatchTrackQueryVariables;
@@ -125128,6 +126581,7 @@ export type QueryVariablesMap = {
   CreateFollowerDefaultEmote: CreateFollowerDefaultEmoteVariables;
   CreateFollowerEmote: CreateFollowerEmoteVariables;
   CreateGameApplication: CreateGameApplicationVariables;
+  CreateHostTrainShareCode: CreateHostTrainShareCodeVariables;
   createModComment: CreateModCommentVariables;
   CreateOauthApp: CreateOauthAppVariables;
   createOptInCampaignInstance: CreateOptInCampaignInstanceVariables;
@@ -125204,6 +126658,7 @@ export type QueryVariablesMap = {
   DeleteUserChannelOfflineImage: DeleteUserChannelOfflineImageVariables;
   DeleteUserClips: DeleteUserClipsVariables;
   DeleteUserPasskey: DeleteUserPasskeyVariables;
+  DeleteUserViewedVideo: DeleteUserViewedVideoVariables;
   DeleteVideoComment: DeleteVideoCommentVariables;
   DenyBansSharingRequests: DenyBansSharingRequestsVariables;
   DenyCaughtAutoModMessage: DenyCaughtAutoModMessageVariables;
@@ -125227,7 +126682,6 @@ export type QueryVariablesMap = {
   disableSpendableBalancePayout: Record<string, never>;
   DisableTwoFactor: DisableTwoFactorVariables;
   DisbandCollaborationGroup: DisbandCollaborationGroupVariables;
-  DiscoveryFeed_FollowUser: DiscoveryFeedFollowUserVariables;
   DiscoveryPreferenceMutation: DiscoveryPreferenceMutationVariables;
   DismissCreatorHomeCard: DismissCreatorHomeCardVariables;
   DismissCreatorHomeCardCommunityCategory: DismissCreatorHomeCardCommunityCategoryVariables;
@@ -125255,6 +126709,7 @@ export type QueryVariablesMap = {
   EditProfile_CreateProfileImageUploadURL: EditProfileCreateProfileImageUploadURLVariables;
   EditProfile_SetUserDefaultProfileImage: EditProfileSetUserDefaultProfileImageVariables;
   EditVideoPropertiesModal_UpdateVideo: EditVideoPropertiesModalUpdateVideoVariables;
+  EjectTrain: EjectTrainVariables;
   EmoteLevelingOpenChests: EmoteLevelingOpenChestsVariables;
   EmoteLevelingShareChestOpenResults: EmoteLevelingShareChestOpenResultsVariables;
   EmotePrefix_SubmitEmotePrefix: EmotePrefixSubmitEmotePrefixVariables;
@@ -125322,6 +126777,7 @@ export type QueryVariablesMap = {
   GetKeyBatchDownloadURL: GetKeyBatchDownloadURLVariables;
   GetRecapAssetUploadConfig: GetRecapAssetUploadConfigVariables;
   GifSettingsPage_UpdateChannelBenefitState: GifSettingsPageUpdateChannelBenefitStateVariables;
+  GifSettingsPage_UpdateChannelGifSettings: GifSettingsPageUpdateChannelGifSettingsVariables;
   GiftFreeSubsQuickAction_RedeemCreatorGift: GiftFreeSubsQuickActionRedeemCreatorGiftVariables;
   GlobalNotificationSettings_setLiveNotificationsEnrollment: GlobalNotificationSettingsSetLiveNotificationsEnrollmentVariables;
   GlobalNotificationSettings_SetNotificationSetting: GlobalNotificationSettingsSetNotificationSettingVariables;
@@ -125370,7 +126826,6 @@ export type QueryVariablesMap = {
   MsaModal_AcceptProgramAgreement: MsaModalAcceptProgramAgreementVariables;
   MWebCancelPaidUpgradeSubscription: MWebCancelPaidUpgradeSubscriptionVariables;
   MWebDoNotRenewSubscription: MWebDoNotRenewSubscriptionVariables;
-  MwebVerticalFeed_ReportFeedInteractions: MwebVerticalFeedReportFeedInteractionsVariables;
   notifyGuestStarFollowers: NotifyGuestStarFollowersVariables;
   OnboardingFollowGame: OnboardingFollowGameVariables;
   OnboardingFollowUser: OnboardingFollowUserVariables;
@@ -125393,6 +126848,7 @@ export type QueryVariablesMap = {
   PostPlay_ReportFeedInteractions: PostPlayReportFeedInteractionsVariables;
   PreviewLiveShoppingOrders: PreviewLiveShoppingOrdersVariables;
   PrimeSubscribe_SpendPrimeSubscriptionCredit: PrimeSubscribeSpendPrimeSubscriptionCreditVariables;
+  ProfileSetupUpdateCrossPostReminder: ProfileSetupUpdateCrossPostReminderVariables;
   PromoteViewerFromRTJQueue: PromoteViewerFromRTJQueueVariables;
   PublishSubscriptionEmote: PublishSubscriptionEmoteVariables;
   PurchaseBusinessOffer: PurchaseBusinessOfferVariables;
@@ -125455,6 +126911,7 @@ export type QueryVariablesMap = {
   RewardedAdsPage_StartSession: RewardedAdsPageStartSessionVariables;
   ScheduleFutureGuestStarInvite: ScheduleFutureGuestStarInviteVariables;
   SecurityPage_LogoutFromAll: Record<string, never>;
+  SelectDropsRewardOption: SelectDropsRewardOptionVariables;
   SendAnimatedChatMessage: SendAnimatedChatMessageVariables;
   SendAnnouncementMessage: SendAnnouncementMessageVariables;
   SendCelebration: SendCelebrationVariables;
@@ -125463,6 +126920,7 @@ export type QueryVariablesMap = {
   sendGifMessage: SendGifMessageVariables;
   SendGigantifiedChatEmote: SendGigantifiedChatEmoteVariables;
   SendHighlightedChatMessage: SendHighlightedChatMessageVariables;
+  SendHostTrainHeartbeat: SendHostTrainHeartbeatVariables;
   SendPinnedChatMessage: SendPinnedChatMessageVariables;
   SendSubsOnlyMessage: SendSubsOnlyMessageVariables;
   SendSupportChatMessage: SendSupportChatMessageVariables;
@@ -125542,8 +127000,10 @@ export type QueryVariablesMap = {
   StartStreamSession: StartStreamSessionVariables;
   StopCostream: StopCostreamVariables;
   StopHostTrain: StopHostTrainVariables;
+  StreamCoachCrossPostReminderAlert_TurnOff: StreamCoachCrossPostReminderAlertTurnOffVariables;
   streamDelayWidgetMutation: StreamDelayWidgetMutationVariables;
   SubBadgeCarouselDescription_Follow: SubBadgeCarouselDescriptionFollowVariables;
+  SubmitAppFeedback: SubmitAppFeedbackVariables;
   SubmitCopyrightClaim: SubmitCopyrightClaimVariables;
   SubmitExternalContent: SubmitExternalContentVariables;
   SubmitSponsorshipAffiliateCode: SubmitSponsorshipAffiliateCodeVariables;
@@ -125583,6 +127043,7 @@ export type QueryVariablesMap = {
   TriggerQuestEventDrop: TriggerQuestEventDropVariables;
   TutorialStatusSetting: TutorialStatusSettingVariables;
   UnassignChannelRole: UnassignChannelRoleVariables;
+  UnassignChannelRolesByType: UnassignChannelRolesByTypeVariables;
   UnassignLeadMod: UnassignLeadModVariables;
   UnassignPreagentRole: UnassignPreagentRoleVariables;
   UnblockUser: UnblockUserVariables;
@@ -125803,6 +127264,7 @@ export type QueryResponseMap = {
   AdvancedBroadcastEligibility: AdvancedBroadcastEligibilityResponse;
   AdvancedSettingsSectionSubsAdFree_Query: AdvancedSettingsSectionSubsAdFreeQueryResponse;
   AffiliateReengagementQuery: AffiliateReengagementQueryResponse;
+  AgencyTalent: AgencyTalentResponse;
   aggregateReactionsBreakdownByContentKeys: AggregateReactionsBreakdownByContentKeysResponse;
   AiConsent: AiConsentResponse;
   AlertAssets: AlertAssetsResponse;
@@ -126096,6 +127558,14 @@ export type QueryResponseMap = {
   ClipComments: ClipCommentsResponse;
   ClipContent_Editor: ClipContentEditorResponse;
   ClipCreatorRecapStatuses: ClipCreatorRecapStatusesResponse;
+  ClipFeedCategoryClips: ClipFeedCategoryClipsResponse;
+  ClipFeedChannelClips: ClipFeedChannelClipsResponse;
+  ClipFeedChatReplay: ClipFeedChatReplayResponse;
+  ClipFeedEditDetails: ClipFeedEditDetailsResponse;
+  ClipFeedLandedClip: ClipFeedLandedClipResponse;
+  ClipFeedRecommendations: ClipFeedRecommendationsResponse;
+  ClipFeedShareDetails: ClipFeedShareDetailsResponse;
+  ClipFeedSuggestions: ClipFeedSuggestionsResponse;
   ClipMetadata: ClipMetadataResponse;
   ClipMetadataBroadcastInfoQuery: ClipMetadataBroadcastInfoQueryResponse;
   ClipMetadataVodInfoQuery: ClipMetadataVodInfoQueryResponse;
@@ -126324,6 +127794,7 @@ export type QueryResponseMap = {
   DropsCodeRewardDetails: DropsCodeRewardDetailsResponse;
   DropsInventoryRewardGroupStatus: DropsInventoryRewardGroupStatusResponse;
   DropsPrivateCallout: DropsPrivateCalloutResponse;
+  DropsRewardOptions: DropsRewardOptionsResponse;
   DropV3OrganizationGames: DropV3OrganizationGamesResponse;
   DSAWizard_Query: DSAWizardQueryResponse;
   DVRAvailabilityQuery: DVRAvailabilityQueryResponse;
@@ -126527,6 +127998,7 @@ export type QueryResponseMap = {
   GetYouTubeExportStatus: GetYouTubeExportStatusResponse;
   GifSettingsPageChannelBenefitState: GifSettingsPageChannelBenefitStateResponse;
   GifSettingsPage_ChannelProducts: GifSettingsPageChannelProductsResponse;
+  GifSettingsPage_GifCooldown: GifSettingsPageGifCooldownResponse;
   GiftCardRedemptionValidation_GetKeyStatus: GiftCardRedemptionValidationGetKeyStatusResponse;
   GiftHeroSlotNudge: GiftHeroSlotNudgeResponse;
   GiftRecipientSearchBar_SearchUsers: GiftRecipientSearchBarSearchUsersResponse;
@@ -126588,8 +128060,12 @@ export type QueryResponseMap = {
   HomeTrackQuery: HomeTrackQueryResponse;
   HostTrainContent: HostTrainContentResponse;
   HostTrainPoll: HostTrainPollResponse;
+  HostTrainReportTrain: HostTrainReportTrainResponse;
   HostTrainSettingsChannel: HostTrainSettingsChannelResponse;
   HostTrainStationChannel: HostTrainStationChannelResponse;
+  HostTrainStationRestriction: HostTrainStationRestrictionResponse;
+  HostTrainStationRestrictions: HostTrainStationRestrictionsResponse;
+  HostTrainStationRestrictionsChannel: HostTrainStationRestrictionsChannelResponse;
   HypeTrainStreamCategory: HypeTrainStreamCategoryResponse;
   IdentityVerificationRequirement: IdentityVerificationRequirementResponse;
   IdentityVerificationRequirementMoneyBanner: IdentityVerificationRequirementMoneyBannerResponse;
@@ -126597,6 +128073,7 @@ export type QueryResponseMap = {
   IncomingAdAlert_SnoozeConfig: IncomingAdAlertSnoozeConfigResponse;
   IncomingRequests: IncomingRequestsResponse;
   IndividualStoryForViewers: IndividualStoryForViewersResponse;
+  InsightsAltViewAvailability: InsightsAltViewAvailabilityResponse;
   Inventory: InventoryResponse;
   InviteOnlyExtensionPage: InviteOnlyExtensionPageResponse;
   IsInLinkOutExperimentClusterQuery: IsInLinkOutExperimentClusterQueryResponse;
@@ -126609,6 +128086,7 @@ export type QueryResponseMap = {
   LastUnbanRequest: LastUnbanRequestResponse;
   LeaderboardBadgePeriod: LeaderboardBadgePeriodResponse;
   LeaderboardSettings_GetLeaderboardSettings: LeaderboardSettingsGetLeaderboardSettingsResponse;
+  LeadModIDs: LeadModIDsResponse;
   LeftNavPayoutCategory: LeftNavPayoutCategoryResponse;
   LegacyViewsTileQuery: LegacyViewsTileQueryResponse;
   LegendaryEmoteSeason: LegendaryEmoteSeasonResponse;
@@ -126674,12 +128152,13 @@ export type QueryResponseMap = {
   MwebChannelVideoPage_Query: MwebChannelVideoPageQueryResponse;
   MwebChannelVODPage_Query: MwebChannelVODPageQueryResponse;
   MwebDirectoryAllQuery: MwebDirectoryAllQueryResponse;
+  MwebDirectoryCategoryClips: MwebDirectoryCategoryClipsResponse;
   MwebDirectoryCategoryInfoQuery: MwebDirectoryCategoryInfoQueryResponse;
   MwebDirectoryCategoryQuery: MwebDirectoryCategoryQueryResponse;
+  MwebDirectoryCategoryVideos: MwebDirectoryCategoryVideosResponse;
   MwebDirectoryCollectionQuery: MwebDirectoryCollectionQueryResponse;
   MwebDiscoveryCollaboratorsQuery: MwebDiscoveryCollaboratorsQueryResponse;
   MWebExpiredSubscriptionsQuery: MWebExpiredSubscriptionsQueryResponse;
-  MwebFeedStreamEndedOverlay: MwebFeedStreamEndedOverlayResponse;
   MwebFollowedOfflineChannelsQuery: MwebFollowedOfflineChannelsQueryResponse;
   MwebFollowingPageQuery: MwebFollowingPageQueryResponse;
   MwebFrontPageQuery: MwebFrontPageQueryResponse;
@@ -126691,12 +128170,8 @@ export type QueryResponseMap = {
   MwebOfflineHomeClips_Query: MwebOfflineHomeClipsQueryResponse;
   MwebPrimeLinkQuery: MwebPrimeLinkQueryResponse;
   MWebSkylineViewerSheet: MWebSkylineViewerSheetResponse;
-  MwebSubfeedByIdQuery: MwebSubfeedByIdQueryResponse;
-  MwebSubfeedCategorySlugQuery: MwebSubfeedCategorySlugQueryResponse;
-  MwebSubfeedCollectionSlugQuery: MwebSubfeedCollectionSlugQueryResponse;
-  MwebSubfeedsQuery: MwebSubfeedsQueryResponse;
   MWebTurboSubscriptionProduct: MWebTurboSubscriptionProductResponse;
-  MwebVerticalFeedItemsQuery: MwebVerticalFeedItemsQueryResponse;
+  MwebVerticalDirectory: MwebVerticalDirectoryResponse;
   MwebVideoPlayer_ViewCount: MwebVideoPlayerViewCountResponse;
   MWebViewerCardModLogsCount: MWebViewerCardModLogsCountResponse;
   MWebViewerSheet: MWebViewerSheetResponse;
@@ -126729,6 +128204,7 @@ export type QueryResponseMap = {
   OneClickEligibility: OneClickEligibilityResponse;
   OnsiteNotifications_ListNotifications: OnsiteNotificationsListNotificationsResponse;
   OnsiteNotifications_Summary: OnsiteNotificationsSummaryResponse;
+  OnsiteNotifications_TargetUser: OnsiteNotificationsTargetUserResponse;
   OpenCallingCallerInfo: OpenCallingCallerInfoResponse;
   PartnerPlusPageQuery: PartnerPlusPageQueryResponse;
   PartnerPlusPendingGrant: PartnerPlusPendingGrantResponse;
@@ -126798,6 +128274,10 @@ export type QueryResponseMap = {
   ProfileBannerPreferences: ProfileBannerPreferencesResponse;
   ProfileBannerSetting: ProfileBannerSettingResponse;
   ProfileImageSetting: ProfileImageSettingResponse;
+  ProfileSetupPartnerInvite: ProfileSetupPartnerInviteResponse;
+  ProfileSetupProfileStep: ProfileSetupProfileStepResponse;
+  ProfileSetupRemindMe: ProfileSetupRemindMeResponse;
+  ProfileSetupSocialProfiles: ProfileSetupSocialProfilesResponse;
   ProgressionTrackSelections: ProgressionTrackSelectionsResponse;
   PromotionalBalancePayout: PromotionalBalancePayoutResponse;
   PubSubSimulator: PubSubSimulatorResponse;
@@ -126883,7 +128363,6 @@ export type QueryResponseMap = {
   SecurityPage_UserSessions: SecurityPageUserSessionsResponse;
   SegmentPopover: SegmentPopoverResponse;
   SelfModStatus: SelfModStatusResponse;
-  SelfStoryShelfPreview: SelfStoryShelfPreviewResponse;
   SessionInviteLink: SessionInviteLinkResponse;
   Settings_ChannelChat_BannedChatters: SettingsChannelChatBannedChattersResponse;
   Settings_ChannelClipsSettings: SettingsChannelClipsSettingsResponse;
@@ -126976,7 +128455,6 @@ export type QueryResponseMap = {
   StoryPreviewChannel: StoryPreviewChannelResponse;
   StoryPreviewsWithOrder: StoryPreviewsWithOrderResponse;
   StorySettings: StorySettingsResponse;
-  StoryShelfPreviews: StoryShelfPreviewsResponse;
   StorySummary: StorySummaryResponse;
   StreamAlertSetQuery: StreamAlertSetQueryResponse;
   StreamCategory: StreamCategoryResponse;
@@ -127248,6 +128726,7 @@ export type QueryResponseMap = {
   ViewerCard: ViewerCardResponse;
   ViewerCardCommunityMomentCarousel_MomentBadge: ViewerCardCommunityMomentCarouselMomentBadgeResponse;
   ViewerCard_CommunityMoments: ViewerCardCommunityMomentsResponse;
+  ViewerCardGiftChannel: ViewerCardGiftChannelResponse;
   ViewerCardHeader: ViewerCardHeaderResponse;
   ViewerCardModLogs: ViewerCardModLogsResponse;
   ViewerCardModLogsAccessQuery: ViewerCardModLogsAccessQueryResponse;
@@ -127268,6 +128747,16 @@ export type QueryResponseMap = {
   VIPs: VIPsResponse;
   VODMidrollManager: VODMidrollManagerResponse;
   VODPreviewOverlay: VODPreviewOverlayResponse;
+  VodStreamActivityCanCreateClip: VodStreamActivityCanCreateClipResponse;
+  VodStreamActivityChannelEditors: VodStreamActivityChannelEditorsResponse;
+  VodStreamActivityChatReplay: VodStreamActivityChatReplayResponse;
+  VodStreamActivityClipBySlug: VodStreamActivityClipBySlugResponse;
+  VodStreamActivityClipDownload: VodStreamActivityClipDownloadResponse;
+  VodStreamActivityClips: VodStreamActivityClipsResponse;
+  VodStreamActivitySwitcher: VodStreamActivitySwitcherResponse;
+  VodStreamActivityTimeseries: VodStreamActivityTimeseriesResponse;
+  VodStreamActivityTopClips: VodStreamActivityTopClipsResponse;
+  VodStreamActivityVideo: VodStreamActivityVideoResponse;
   WalletBalances: WalletBalancesResponse;
   WatchStreakExperiment: WatchStreakExperimentResponse;
   WatchTrackQuery: WatchTrackQueryResponse;
@@ -127467,6 +128956,7 @@ export type QueryResponseMap = {
   CreateFollowerDefaultEmote: CreateFollowerDefaultEmoteResponse;
   CreateFollowerEmote: CreateFollowerEmoteResponse;
   CreateGameApplication: CreateGameApplicationResponse;
+  CreateHostTrainShareCode: CreateHostTrainShareCodeResponse;
   createModComment: CreateModCommentResponse;
   CreateOauthApp: CreateOauthAppResponse;
   createOptInCampaignInstance: CreateOptInCampaignInstanceResponse;
@@ -127543,6 +129033,7 @@ export type QueryResponseMap = {
   DeleteUserChannelOfflineImage: DeleteUserChannelOfflineImageResponse;
   DeleteUserClips: DeleteUserClipsResponse;
   DeleteUserPasskey: DeleteUserPasskeyResponse;
+  DeleteUserViewedVideo: DeleteUserViewedVideoResponse;
   DeleteVideoComment: DeleteVideoCommentResponse;
   DenyBansSharingRequests: DenyBansSharingRequestsResponse;
   DenyCaughtAutoModMessage: DenyCaughtAutoModMessageResponse;
@@ -127566,7 +129057,6 @@ export type QueryResponseMap = {
   disableSpendableBalancePayout: DisableSpendableBalancePayoutResponse;
   DisableTwoFactor: DisableTwoFactorResponse;
   DisbandCollaborationGroup: DisbandCollaborationGroupResponse;
-  DiscoveryFeed_FollowUser: DiscoveryFeedFollowUserResponse;
   DiscoveryPreferenceMutation: DiscoveryPreferenceMutationResponse;
   DismissCreatorHomeCard: DismissCreatorHomeCardResponse;
   DismissCreatorHomeCardCommunityCategory: DismissCreatorHomeCardCommunityCategoryResponse;
@@ -127594,6 +129084,7 @@ export type QueryResponseMap = {
   EditProfile_CreateProfileImageUploadURL: EditProfileCreateProfileImageUploadURLResponse;
   EditProfile_SetUserDefaultProfileImage: EditProfileSetUserDefaultProfileImageResponse;
   EditVideoPropertiesModal_UpdateVideo: EditVideoPropertiesModalUpdateVideoResponse;
+  EjectTrain: EjectTrainResponse;
   EmoteLevelingOpenChests: EmoteLevelingOpenChestsResponse;
   EmoteLevelingShareChestOpenResults: EmoteLevelingShareChestOpenResultsResponse;
   EmotePrefix_SubmitEmotePrefix: EmotePrefixSubmitEmotePrefixResponse;
@@ -127661,6 +129152,7 @@ export type QueryResponseMap = {
   GetKeyBatchDownloadURL: GetKeyBatchDownloadURLResponse;
   GetRecapAssetUploadConfig: GetRecapAssetUploadConfigResponse;
   GifSettingsPage_UpdateChannelBenefitState: GifSettingsPageUpdateChannelBenefitStateResponse;
+  GifSettingsPage_UpdateChannelGifSettings: GifSettingsPageUpdateChannelGifSettingsResponse;
   GiftFreeSubsQuickAction_RedeemCreatorGift: GiftFreeSubsQuickActionRedeemCreatorGiftResponse;
   GlobalNotificationSettings_setLiveNotificationsEnrollment: GlobalNotificationSettingsSetLiveNotificationsEnrollmentResponse;
   GlobalNotificationSettings_SetNotificationSetting: GlobalNotificationSettingsSetNotificationSettingResponse;
@@ -127709,7 +129201,6 @@ export type QueryResponseMap = {
   MsaModal_AcceptProgramAgreement: MsaModalAcceptProgramAgreementResponse;
   MWebCancelPaidUpgradeSubscription: MWebCancelPaidUpgradeSubscriptionResponse;
   MWebDoNotRenewSubscription: MWebDoNotRenewSubscriptionResponse;
-  MwebVerticalFeed_ReportFeedInteractions: MwebVerticalFeedReportFeedInteractionsResponse;
   notifyGuestStarFollowers: NotifyGuestStarFollowersResponse;
   OnboardingFollowGame: OnboardingFollowGameResponse;
   OnboardingFollowUser: OnboardingFollowUserResponse;
@@ -127732,6 +129223,7 @@ export type QueryResponseMap = {
   PostPlay_ReportFeedInteractions: PostPlayReportFeedInteractionsResponse;
   PreviewLiveShoppingOrders: PreviewLiveShoppingOrdersResponse;
   PrimeSubscribe_SpendPrimeSubscriptionCredit: PrimeSubscribeSpendPrimeSubscriptionCreditResponse;
+  ProfileSetupUpdateCrossPostReminder: ProfileSetupUpdateCrossPostReminderResponse;
   PromoteViewerFromRTJQueue: PromoteViewerFromRTJQueueResponse;
   PublishSubscriptionEmote: PublishSubscriptionEmoteResponse;
   PurchaseBusinessOffer: PurchaseBusinessOfferResponse;
@@ -127794,6 +129286,7 @@ export type QueryResponseMap = {
   RewardedAdsPage_StartSession: RewardedAdsPageStartSessionResponse;
   ScheduleFutureGuestStarInvite: ScheduleFutureGuestStarInviteResponse;
   SecurityPage_LogoutFromAll: SecurityPageLogoutFromAllResponse;
+  SelectDropsRewardOption: SelectDropsRewardOptionResponse;
   SendAnimatedChatMessage: SendAnimatedChatMessageResponse;
   SendAnnouncementMessage: SendAnnouncementMessageResponse;
   SendCelebration: SendCelebrationResponse;
@@ -127802,6 +129295,7 @@ export type QueryResponseMap = {
   sendGifMessage: SendGifMessageResponse;
   SendGigantifiedChatEmote: SendGigantifiedChatEmoteResponse;
   SendHighlightedChatMessage: SendHighlightedChatMessageResponse;
+  SendHostTrainHeartbeat: SendHostTrainHeartbeatResponse;
   SendPinnedChatMessage: SendPinnedChatMessageResponse;
   SendSubsOnlyMessage: SendSubsOnlyMessageResponse;
   SendSupportChatMessage: SendSupportChatMessageResponse;
@@ -127881,8 +129375,10 @@ export type QueryResponseMap = {
   StartStreamSession: StartStreamSessionResponse;
   StopCostream: StopCostreamResponse;
   StopHostTrain: StopHostTrainResponse;
+  StreamCoachCrossPostReminderAlert_TurnOff: StreamCoachCrossPostReminderAlertTurnOffResponse;
   streamDelayWidgetMutation: StreamDelayWidgetMutationResponse;
   SubBadgeCarouselDescription_Follow: SubBadgeCarouselDescriptionFollowResponse;
+  SubmitAppFeedback: SubmitAppFeedbackResponse;
   SubmitCopyrightClaim: SubmitCopyrightClaimResponse;
   SubmitExternalContent: SubmitExternalContentResponse;
   SubmitSponsorshipAffiliateCode: SubmitSponsorshipAffiliateCodeResponse;
@@ -127922,6 +129418,7 @@ export type QueryResponseMap = {
   TriggerQuestEventDrop: TriggerQuestEventDropResponse;
   TutorialStatusSetting: TutorialStatusSettingResponse;
   UnassignChannelRole: UnassignChannelRoleResponse;
+  UnassignChannelRolesByType: UnassignChannelRolesByTypeResponse;
   UnassignLeadMod: UnassignLeadModResponse;
   UnassignPreagentRole: UnassignPreagentRoleResponse;
   UnblockUser: UnblockUserResponse;
